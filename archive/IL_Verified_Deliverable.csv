@@ -1,0 +1,2 @@
+company_name,url,final_url,domain,product_fit,fit_score,fit_signals,entity_type,email,email_source,verification_status,phone,source_url,reason,qualified,score,bouncer_status,bouncer_reason
+A&L's Construction and Redi-Mix,https://alconcrete.com/,https://alconcrete.com/,alconcrete.com,1,29,fit_score=29;signals=token:+|title:+|kw:+28|title:+|kw:+12|title:+|kw:+11|title:+|kw:+11|kw:-2|title:+|kw:+3|title:+|kw:+20|allowlist:+,producer,info@alconcrete.com,mailto/raw/decoded,mx_present,+10009048,https://alconcrete.com/,contacts,maybe,70,deliverable,accepted_email

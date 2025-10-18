@@ -4,3 +4,8 @@ selectolax>=0.3.21
 tldextract>=5.1.2
 phonenumbers>=8.13.45
 dnspython>=2.6.1
+fastapi==0.112.2
+uvicorn[standard]==0.30.6
+gspread==6.1.2
+google-auth==2.34.0
+google-auth-oauthlib==1.2.1
