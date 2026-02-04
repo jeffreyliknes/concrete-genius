@@ -3,7 +3,9 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
 // https://astro.build/config
+const siteUrl = process.env.PUBLIC_SITE_URL ?? 'https://concrete-genius-web.vercel.app';
+
 export default defineConfig({
-  site: 'https://concrete-genius-web.vercel.app',
+  site: siteUrl,
   integrations: [sitemap()],
 });
