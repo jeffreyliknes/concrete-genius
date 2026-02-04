@@ -1,0 +1,122 @@
+---
+interface Props {
+  title: string;
+  subtitle?: string;
+  centered?: boolean;
+  size?: 'normal' | 'large';
+}
+
+const { 
+  title, 
+  subtitle, 
+  centered = true, 
+  size = 'large' 
+} = Astro.props;
+---
+
+<section class={`hero ${size === 'large' ? 'hero-large' : ''} ${centered ? 'hero-centered' : ''}`}>
+  <div class="container">
+    <div class="hero-content">
+      <h1 class="hero-title">{title}</h1>
+      {subtitle && <p class="hero-subtitle">{subtitle}</p>}
+      <div class="hero-actions">
+        <slot />
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+    color: var(--color-white);
+    padding: var(--space-12) 0;
+    position: relative;
+  }
+  
+  .hero-large {
+    padding: var(--space-16) 0;
+  }
+  
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+      linear-gradient(30deg, rgba(255, 255, 255, 0.05) 12%, transparent 12.5%, transparent 87%, rgba(255, 255, 255, 0.05) 87.5%, rgba(255, 255, 255, 0.05)),
+      linear-gradient(150deg, rgba(255, 255, 255, 0.05) 12%, transparent 12.5%, transparent 87%, rgba(255, 255, 255, 0.05) 87.5%, rgba(255, 255, 255, 0.05)),
+      linear-gradient(30deg, rgba(255, 255, 255, 0.05) 12%, transparent 12.5%, transparent 87%, rgba(255, 255, 255, 0.05) 87.5%, rgba(255, 255, 255, 0.05)),
+      linear-gradient(150deg, rgba(255, 255, 255, 0.05) 12%, transparent 12.5%, transparent 87%, rgba(255, 255, 255, 0.05) 87.5%, rgba(255, 255, 255, 0.05));
+    background-size: 80px 140px;
+    background-position: 0 0, 0 0, 40px 70px, 40px 70px;
+    opacity: 0.3;
+    pointer-events: none;
+  }
+  
+  .hero-content {
+    position: relative;
+    z-index: 1;
+  }
+  
+  .hero-centered {
+    text-align: center;
+  }
+  
+  .hero-centered .hero-content {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  
+  .hero-title {
+    color: var(--color-white);
+    margin-bottom: var(--space-4);
+    line-height: var(--line-height-tight);
+  }
+  
+  .hero-subtitle {
+    font-size: var(--font-size-xl);
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: var(--space-6);
+    line-height: var(--line-height-normal);
+  }
+  
+  .hero-actions {
+    display: flex;
+    gap: var(--space-3);
+    flex-wrap: wrap;
+  }
+  
+  .hero-centered .hero-actions {
+    justify-content: center;
+  }
+  
+  @media (max-width: 768px) {
+    .hero {
+      padding: var(--space-10) 0;
+    }
+    
+    .hero-large {
+      padding: var(--space-12) 0;
+    }
+    
+    .hero-title {
+      font-size: var(--font-size-4xl);
+    }
+    
+    .hero-subtitle {
+      font-size: var(--font-size-lg);
+    }
+    
+    .hero-actions {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    
+    .hero-centered .hero-actions {
+      align-items: center;
+    }
+  }
+</style>

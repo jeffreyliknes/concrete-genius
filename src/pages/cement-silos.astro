@@ -1,0 +1,356 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SpecTable from '../components/SpecTable.astro';
+---
+
+<BaseLayout 
+  title="Cement Silos | Horizontal & Vertical Models | Concrete Genius"
+  description="Durable cement silos from 24.5 m³ to 99 m³. Horizontal and vertical models with integrated conveyors and dust collection."
+  image="/images/silos/CG50V.png">
+  <main class="page page--product page--silos">
+    
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero__content grid grid-2">
+          <div class="hero__text reveal">
+            <span class="hero__badge">CEMENT STORAGE SOLUTION</span>
+            <h1>Cement Silos — Horizontal & Vertical Models</h1>
+            <p class="hero__lead">
+              Durable, high-capacity silos designed for mobility, safety, and precision. From compact stackable units to large stationary bins—built for concrete producers who demand reliability.
+            </p>
+            <div class="hero__cta-row">
+              <a class="cta cta--primary" href="/contact">Inquire Now</a>
+              <a class="cta cta--secondary" href="#horizontal-models">View Models</a>
+            </div>
+          </div>
+          <figure class="hero__media hero__media--silos reveal">
+            <img 
+              src="/images/silos/Group-11.png"
+              alt="Concrete Genius Vertical Silo — CG100V"
+              loading="eager">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMMON FEATURES -->
+    <section class="main-content section--stats">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <h2>Built for the Field</h2>
+          <p class="lead">Performance, speed, and options across every model</p>
+        </div>
+        <div class="features-grid grid grid-3">
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2v20M2 12h20"></path>
+                <path d="M5 4v16M19 4v16"></path>
+              </svg>
+            </div>
+            <h3>Built for Performance</h3>
+            <p class="muted">Manganese-steel construction, precision-fit cones, and heavy-duty welds ensure lasting performance in harsh environments.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="22 12 16 12 14 15 10 15 8 12 2 12"></polyline>
+                <path d="M5 17H19a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2z"></path>
+              </svg>
+            </div>
+            <h3>Plug-and-Pour Design</h3>
+            <p class="muted">Fast setup with integrated conveyors, control panels, and aeration—ready for site use within hours.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="8" x2="12" y2="12"></line>
+                <line x1="12" y1="16" x2="12.01" y2="16"></line>
+              </svg>
+            </div>
+            <h3>Smart Options</h3>
+            <p class="muted">Dust collection, level indicators, safety ladders, and handrails available across all models.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HORIZONTAL MODELS -->
+    <section class="main-content section--light" id="horizontal-models">
+      <div class="container">
+        <div class="reveal">
+          <h2>Horizontal Models</h2>
+          <p class="lead">Portable, stackable, and mobile options</p>
+        </div>
+        <div class="silos-grid grid grid-2">
+          <article class="silo-card reveal">
+            <div class="silo-card-inner">
+              <div class="silo-card-image">
+                <img src="/images/silos/CG24H.png" alt="CG24H Compact Horizontal Silo" loading="lazy">
+              </div>
+              <h3>CG24H — Compact Horizontal Silo</h3>
+              <p class="muted silo-desc">24.5 m³ capacity • 40 US tons • 6600 kg weight. Stackable, transport-ready with twin conveyors and WAM R03 dust collector.</p>
+              <a class="cta cta--secondary cta--pdf" href="/pdfs/CG24H-SILO-Specs.pdf" target="_blank" rel="noopener">Download Specs (PDF)</a>
+              <p class="silo-tags">HORIZONTAL — COMPACT — EASY TRANSPORT</p>
+              <SpecTable specs={[
+                { label: 'Capacity', value: '24.5 m³' },
+                { label: 'Storage', value: '40 US tons' },
+                { label: 'Weight', value: '6600 kg' },
+                { label: 'Configuration', value: 'Stackable, twin conveyors' },
+                { label: 'Dust Collection', value: 'WAM R03 dust collector' },
+              ]} />
+            </div>
+          </article>
+          <article class="silo-card reveal">
+            <div class="silo-card-inner">
+              <div class="silo-card-image">
+                <img src="/images/silos/CG27HM.png" alt="CG27HM Mobile Horizontal Silo" loading="lazy">
+              </div>
+              <h3>CG27HM — Mobile Horizontal Silo</h3>
+              <p class="muted silo-desc">27 m³ capacity • 38.5 US tons • dual 11 kW conveyors. Includes pulse air-jet dust collector, pressure relief valve, and full control box.</p>
+              <a class="cta cta--secondary cta--pdf" href="/pdfs/CG27HM-SILO-Specs.pdf" target="_blank" rel="noopener">Download Specs (PDF)</a>
+              <p class="silo-tags">HORIZONTAL — MOBILE — INTEGRATED CONTROLS</p>
+              <SpecTable specs={[
+                { label: 'Capacity', value: '27 m³' },
+                { label: 'Storage', value: '38.5 US tons' },
+                { label: 'Conveyors', value: 'Dual 11 kW' },
+                { label: 'Dust Collection', value: 'Pulse air-jet collector' },
+                { label: 'Controls', value: 'Full control box included' },
+              ]} />
+            </div>
+          </article>
+        </div>
+        <p class="muted text-center reveal" style="margin-top: var(--spacing-lg); font-size: 0.875rem;">
+          CG53H model specifications available upon request. <a href="/contact" style="color: var(--cg-accent);">Contact us</a> for details.
+        </p>
+      </div>
+    </section>
+
+    <!-- VERTICAL MODELS -->
+    <section class="main-content section--stats">
+      <div class="container">
+        <div class="reveal">
+          <h2>Vertical Models</h2>
+          <p class="lead">High-capacity stationary silos</p>
+        </div>
+        <div class="silos-grid grid grid-2">
+          <article class="silo-card reveal">
+            <div class="silo-card-inner">
+              <div class="silo-card-image silo-card-image--vertical">
+                <img src="/images/silos/CG50V.png" alt="CG50V Mid-Capacity Vertical Silo" loading="lazy">
+              </div>
+              <h3>CG50V — Mid-Capacity Vertical Silo</h3>
+              <p class="muted silo-desc">50 m³ volume • 53 tons storage • polyurethane-coated steel. Optional safety cage, handrail system, and WAM SiloTop filter package.</p>
+              <a class="cta cta--secondary cta--pdf" href="/pdfs/CG50V-SILO-Specs.pdf" target="_blank" rel="noopener">Download Specs (PDF)</a>
+              <p class="silo-tags silo-tags--vertical">VERTICAL — MID-CAPACITY — WIRELESS</p>
+              <SpecTable specs={[
+                { label: 'Volume', value: '50 m³' },
+                { label: 'Storage', value: '53 tons' },
+                { label: 'Material', value: 'Polyurethane-coated steel' },
+                { label: 'Safety Options', value: 'Cage, handrail system (optional)' },
+                { label: 'Dust System', value: 'WAM SiloTop filter package' },
+              ]} />
+            </div>
+          </article>
+          <article class="silo-card reveal">
+            <div class="silo-card-inner">
+              <div class="silo-card-image silo-card-image--vertical">
+                <img src="/images/silos/CG100V.png" alt="CG100V High-Capacity Vertical Silo" loading="lazy">
+              </div>
+              <h3>CG100V — High-Capacity Vertical Silo</h3>
+              <p class="muted silo-desc">99 m³ capacity • ~105 tons storage. Equipped with WAM dust collector, pressure relief valve, ladders and handrail kit for max safety.</p>
+              <a class="cta cta--secondary cta--pdf" href="/pdfs/CG100V-SILO-Specs.pdf" target="_blank" rel="noopener">Download Specs (PDF)</a>
+              <p class="silo-tags silo-tags--vertical">VERTICAL — HIGH-CAPACITY — WIRELESS</p>
+              <SpecTable specs={[
+                { label: 'Capacity', value: '99 m³' },
+                { label: 'Storage', value: '~105 tons' },
+                { label: 'Dust Collection', value: 'WAM dust collector' },
+                { label: 'Safety Features', value: 'Pressure relief valve' },
+                { label: 'Access', value: 'Ladders and handrail kit' },
+              ]} />
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODEL COMPARISON (dark) -->
+    <section class="main-content section--dark">
+      <div class="container">
+        <div class="reveal">
+          <h2 class="text-center">Model Comparison</h2>
+          <p class="lead text-center">At a glance</p>
+        </div>
+        <div class="comparison-wrapper reveal">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th>Model</th>
+                <th>Type</th>
+                <th>Capacity</th>
+                <th>Storage</th>
+                <th>Key Features</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>CG24H</strong></td>
+                <td>Horizontal</td>
+                <td>24.5 m³</td>
+                <td>40 US tons</td>
+                <td>Stackable, twin conveyors</td>
+              </tr>
+              <tr>
+                <td><strong>CG27HM</strong></td>
+                <td>Horizontal</td>
+                <td>27 m³</td>
+                <td>38.5 US tons</td>
+                <td>Mobile, full control box</td>
+              </tr>
+              <tr>
+                <td><strong>CG53H</strong></td>
+                <td>Horizontal</td>
+                <td>TBD</td>
+                <td>TBD</td>
+                <td>Contact for details</td>
+              </tr>
+              <tr>
+                <td><strong>CG50V</strong></td>
+                <td>Vertical</td>
+                <td>50 m³</td>
+                <td>53 tons</td>
+                <td>Safety cage, WAM filter</td>
+              </tr>
+              <tr>
+                <td><strong>CG100V</strong></td>
+                <td>Vertical</td>
+                <td>99 m³</td>
+                <td>~105 tons</td>
+                <td>High capacity, full safety kit</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-panel reveal text-center">
+          <span class="hero__badge">Ready to talk</span>
+          <h2>Get Pricing or Ask About Availability</h2>
+          <p class="muted">Tell us your unique needs and requirements, and we'll recommend the best fit model and provide accurate pricing.</p>
+          <a class="cta cta--primary" href="/contact">Enquire Pricing</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <a class="float-cta" href="/contact" aria-label="Enquire Pricing">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M5 12h14M13 5l7 7-7 7" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+    <span>Enquire Pricing</span>
+  </a>
+
+  <script>
+  (function(){
+    function init(){
+      const root = document.querySelector('.page--silos');
+      if(!root) return;
+      const reveals = root.querySelectorAll('.reveal');
+      const revealIO = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if(entry.isIntersecting){ entry.target.classList.add('on'); revealIO.unobserve(entry.target); }
+        });
+      }, { threshold: 0.12 });
+      reveals.forEach(el => revealIO.observe(el));
+    }
+    document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', init) : init();
+  })();
+  </script>
+</BaseLayout>
+
+<style>
+  .hero__media--silos img {
+    max-height: 500px;
+    width: auto;
+    object-fit: contain;
+  }
+  .feature-icon {
+    width: 64px; height: 64px; display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(135deg, var(--cg-accent), var(--cg-accent-dark));
+    border-radius: 12px; margin-bottom: var(--spacing-md); color: var(--cg-white);
+  }
+  .section-header h2 { margin-bottom: var(--spacing-sm); }
+  .section-header .lead { margin: 0 auto; }
+  .silos-grid { gap: var(--spacing-xl); margin-top: var(--spacing-xl); }
+  .silo-card-inner {
+    background: rgba(255, 255, 255, 0.95);
+    padding: var(--spacing-xl);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  }
+  .silo-card-image {
+    margin: calc(-1 * var(--spacing-xl)) calc(-1 * var(--spacing-xl)) var(--spacing-md);
+    border-radius: 12px 12px 0 0;
+    overflow: hidden;
+    background: var(--cg-light);
+  }
+  .silo-card-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+  }
+  .silo-card-image--vertical img { max-height: 220px; object-fit: contain; object-position: center top; }
+  .silo-desc { margin-bottom: var(--spacing-md); }
+  .cta--pdf { margin-bottom: var(--spacing-sm); display: inline-block; }
+  .silo-tags {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--cg-gray);
+    margin-bottom: var(--spacing-md);
+  }
+  .silo-tags--vertical { color: var(--cg-primary); }
+  .silo-card h3, .feature-card h3 { margin-bottom: var(--spacing-sm); }
+  .comparison-wrapper {
+    overflow-x: auto;
+    margin-top: var(--spacing-xl);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  }
+  .comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.95);
+  }
+  .comparison-table thead { background: var(--cg-primary); color: var(--cg-white); }
+  .comparison-table th {
+    padding: var(--spacing-md) var(--spacing-lg);
+    text-align: left;
+    font-weight: 700;
+    font-size: 0.9375rem;
+  }
+  .comparison-table td {
+    padding: var(--spacing-md) var(--spacing-lg);
+    border-bottom: 1px solid var(--cg-light);
+    color: var(--cg-gray-dark);
+  }
+  .comparison-table tbody tr:last-child td { border-bottom: none; }
+  .comparison-table tbody tr:hover { background: var(--cg-light); }
+  .section--dark .spec-table-wrapper { background: rgba(255,255,255,0.95); border-radius: 8px; }
+  .section--dark .spec-table th { background: var(--cg-light); color: var(--cg-primary); }
+  .section--dark .spec-table td { color: var(--cg-gray-dark); }
+  @media (max-width: 768px) {
+    .silos-grid { grid-template-columns: 1fr; }
+    .comparison-table th, .comparison-table td { padding: var(--spacing-sm); font-size: 0.875rem; }
+  }
+</style>

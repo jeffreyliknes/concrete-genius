@@ -1,0 +1,70 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Thank You | Concrete Genius"
+  description="Thanks for reaching out. A Concrete Genius specialist will follow up shortly."
+  image="/images/logo.png">
+  <main class="page page--thank-you">
+    <section class="hero">
+      <div class="container">
+        <div class="hero__content grid grid-2">
+          <div class="hero__text">
+            <span class="hero__badge">Thank You</span>
+            <h1>We’ve received your request</h1>
+            <p class="hero__lead">A member of our team will follow up shortly. If this is urgent, call us and we’ll get you the right person.</p>
+            <div class="hero__cta-row">
+              <a class="cta cta--primary" href="/contact">Back to Contact</a>
+              <a class="cta cta--secondary" href="/products">Explore Products</a>
+            </div>
+          </div>
+          <div class="hero__media hero__media--panel">
+            <div class="thank-you-panel">
+              <h3>What happens next?</h3>
+              <ul>
+                <li>We review your request and project details.</li>
+                <li>A specialist follows up to confirm requirements.</li>
+                <li>We share specs, pricing, and next steps.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</BaseLayout>
+
+<style>
+  .hero__media--panel {
+    display: flex;
+    align-items: center;
+  }
+  .thank-you-panel {
+    background: var(--cg-white);
+    border-radius: 12px;
+    padding: var(--spacing-xl);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  }
+  .thank-you-panel h3 {
+    color: var(--cg-primary);
+    margin-bottom: var(--spacing-sm);
+  }
+  .thank-you-panel ul {
+    list-style: none;
+    display: grid;
+    gap: var(--spacing-sm);
+    color: var(--cg-gray-dark);
+    margin: 0;
+    padding: 0;
+  }
+  .thank-you-panel ul li::before {
+    content: '✓';
+    color: var(--cg-accent);
+    font-weight: 700;
+    margin-right: var(--spacing-xs);
+  }
+  @media (max-width: 768px) {
+    .hero__content { grid-template-columns: 1fr; }
+  }
+</style>

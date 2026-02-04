@@ -1,0 +1,320 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout 
+  title="FAQ | Concrete Genius"
+  description="Answers on OMNI-Mixing Technology™, mobile continuous mixers, and Concrete CloudOps™. Specs, pricing, and how to buy."
+  image="/images/logo.png">
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is Concrete Genius Gen‑5?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Concrete Genius Gen‑5 is a mass‑flow, feedback‑controlled platform. Not “volumetric.” We measure and adjust every ingredient in real time for accuracy, traceability, and fewer rejected loads."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Gen‑5 a volumetric system?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Gen‑5 is a continuous, mass‑flow platform. We digitally measure the mass flow of cement, water, and admixtures, compare to target, and auto‑correct in real time. Volumetric systems infer flow from volume; we measure mass directly for tighter tolerances."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do you measure and control ingredients?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Mass‑flow sensors across ingredients (not just volume estimates). Closed‑loop control: measure → compare → adjust every second. Digital measurement of all ingredients + audit logs. Calibration workflow that locks in accuracy and is easy to verify."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much data do you capture during a pour?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We log data every second and by 1‑gallon increments. ~7 m³ (one drum): ~14 data points (batch). Gen‑5: ~1,700 one‑gal batches ≈ 42,000 data points. 45 m³ (≈6 drums): 85 points (batch). Gen‑5: ~11,000 one‑gal batches ≈ 252,000 points. 550 m³ (≈79 drums): 1,100 points (batch). Gen‑5: ~138,000 one‑gal batches ≈ 3.3M points. Bottom line: orders of magnitude more data for QC, owners, and agencies."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is mass‑flow calculated?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We calculate ingredient flow by mass using: M = ρ × A × v × Cv (density × area × velocity × volume concentration). Measuring mass (not just volume) tightens control of cement content and w/c ratio."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How fast does the system correct deviations?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Gen‑5 runs closed‑loop feedback: it detects deviation and auto‑corrects dosing within seconds—no “chasing the mix.”"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How many admixtures can be used?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Four admixtures are standard; upgradeable to six. Low/high‑flow options, individually metered and logged per second."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is there a winter package?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Our winter package protects lines and components from freezing so dosing remains in tolerance."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you provide digital batch records?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Digital batch records per pour with second‑by‑second traces for cement, water, admixtures, and yield—ready for owners, DOTs, EPCs, and internal audits."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Concrete CloudOps™ support remote viewing and control?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Concrete CloudOps™ supports secure remote viewing/control, geo‑fencing, mix design governance, alerts, and fleet‑level transparency."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What are the key advantages?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Continuous production without batch stops. Consistent proportioning of all ingredients. Digital measurement + feedback control for accuracy. Remote data acquisition, logging, retrieval. Digital batch record over the entire pour. Mix design security, role‑based access, geo‑fencing. Error identification, instant notifications, and transparent audit trails."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I buy a system?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Outright purchase with assisted deployment and operator/QC training. Ask about lead times and current financing partners."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What support do you provide after purchase?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Remote diagnostics, parts availability, field service, and ongoing training. We stay engaged so you hit spec and schedule."
+        }
+      }
+    ]
+  })} />
+  <main class="page page--faq">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero__content grid grid-2">
+          <div class="hero__text reveal">
+            <span class="hero__badge">Concrete Genius FAQs</span>
+            <h1>Find answers about OMNI-Mixing Technology™, mobile continuous mixers, and Concrete CloudOps™</h1>
+            <p class="hero__lead">Discover specs, pricing, and how to buy. If you don’t see your question, just reach out and we’ll help.</p>
+            <div class="hero__cta-row">
+              <a class="cta cta--primary" href="/contact">Ask a Question</a>
+              <a class="cta cta--secondary" href="#faqs">View FAQs</a>
+            </div>
+          </div>
+          <div class="hero__media hero__media--video reveal">
+            <div class="video-16x9">
+              <iframe
+                src="https://www.youtube.com/embed/t_Ay2W-JMOQ?start=6"
+                title="Concrete Genius FAQ Overview"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="main-content">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <h2>Support & Specs</h2>
+          <p class="lead">Frequently Asked Questions</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQS -->
+    <section class="main-content section--stats" id="faqs">
+      <div class="container">
+        <div class="faq-list">
+          <details class="faq-item reveal" open>
+            <summary>What is Concrete Genius Gen‑5?</summary>
+            <p>Concrete Genius Gen‑5 is a mass‑flow, feedback‑controlled platform. Not “volumetric.” We measure and adjust every ingredient in real time for accuracy, traceability, and fewer rejected loads.</p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>Is Gen‑5 a volumetric system?</summary>
+            <p>No. Gen‑5 is a continuous, mass‑flow platform. We digitally measure the mass flow of cement, water, and admixtures, compare to target, and auto‑correct in real time. Volumetric systems infer flow from volume; we measure mass directly for tighter tolerances.</p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>How do you measure and control ingredients?</summary>
+            <ul>
+              <li>Mass‑flow sensors across ingredients (not just volume estimates).</li>
+              <li>Closed‑loop control: measure → compare → adjust every second.</li>
+              <li>Digital measurement of all ingredients + audit logs.</li>
+              <li>Calibration workflow that locks in accuracy and is easy to verify.</li>
+            </ul>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>How much data do you capture during a pour?</summary>
+            <p>We log data every second and by 1‑gallon increments. For context:</p>
+            <ul>
+              <li>~7 m³ (one drum): ~14 data points (batch). Gen‑5: ~1,700 one‑gal batches ≈ 42,000 data points.</li>
+              <li>45 m³ (≈6 drums): 85 points (batch). Gen‑5: ~11,000 one‑gal batches ≈ 252,000 points.</li>
+              <li>550 m³ (≈79 drums): 1,100 points (batch). Gen‑5: ~138,000 one‑gal batches ≈ 3.3M points.</li>
+            </ul>
+            <p>Bottom line: orders of magnitude more data for QC, owners, and agencies.</p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>How is mass‑flow calculated?</summary>
+            <p>We calculate ingredient flow by mass using: <strong>M = ρ × A × v × Cv</strong> (density × area × velocity × volume concentration). Measuring mass (not just volume) tightens control of cement content and w/c ratio.</p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>How fast does the system correct deviations?</summary>
+            <p>Gen‑5 runs closed‑loop feedback: it detects deviation and auto‑corrects dosing within seconds—no “chasing the mix.”</p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>How many admixtures can be used?</summary>
+            <p>Four admixtures are standard; upgradeable to six. Low/high‑flow options, individually metered and logged per second.</p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>Is there a winter package?</summary>
+            <p>Yes. Our winter package protects lines and components from freezing so dosing remains in tolerance.</p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>Do you provide digital batch records?</summary>
+            <p>Digital batch records per pour with second‑by‑second traces for cement, water, admixtures, and yield—ready for owners, DOTs, EPCs, and internal audits.</p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>Does Concrete CloudOps™ support remote viewing and control?</summary>
+            <p>Yes. Concrete CloudOps™ supports secure remote viewing/control, geo‑fencing, mix design governance, alerts, and fleet‑level transparency.</p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>What are the key advantages?</summary>
+            <ul>
+              <li>Continuous production without batch stops.</li>
+              <li>Consistent proportioning of all ingredients.</li>
+              <li>Digital measurement + feedback control for accuracy.</li>
+              <li>Remote data acquisition, logging, retrieval.</li>
+              <li>Digital batch record over the entire pour.</li>
+              <li>Mix design security, role‑based access, geo‑fencing.</li>
+              <li>Error identification, instant notifications, and transparent audit trails.</li>
+            </ul>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>How do I buy a system?</summary>
+            <p>Outright purchase with assisted deployment and operator/QC training. Ask about lead times and current financing partners.</p>
+          </details>
+
+          <details class="faq-item reveal">
+            <summary>What support do you provide after purchase?</summary>
+            <p>Remote diagnostics, parts availability, field service, and ongoing training. We stay engaged so you hit spec and schedule.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-panel reveal text-center">
+          <span class="hero__badge">Need more detail?</span>
+          <h2>Talk to a Concrete Genius Specialist</h2>
+          <p class="cta-panel__lead">We’ll help you select the right system, review specs, and plan your rollout.</p>
+          <a class="cta cta--primary" href="/contact">Get Answers</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+  (function(){
+    function init(){
+      const root = document.querySelector('.page--faq');
+      if(!root) return;
+      const reveals = root.querySelectorAll('.reveal');
+      const revealIO = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if(entry.isIntersecting){ entry.target.classList.add('on'); revealIO.unobserve(entry.target); }
+        });
+      }, { threshold: 0.12 });
+      reveals.forEach(el => revealIO.observe(el));
+    }
+    document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', init) : init();
+  })();
+  </script>
+</BaseLayout>
+
+<style>
+  .hero__media--video .video-16x9 {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+  }
+  .section-header .lead { margin: 0 auto; }
+  .faq-list {
+    display: grid;
+    gap: var(--spacing-md);
+  }
+  .faq-item {
+    background: var(--cg-white);
+    border-radius: 12px;
+    padding: var(--spacing-lg);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+  }
+  .faq-item summary {
+    cursor: pointer;
+    font-weight: 700;
+    color: var(--cg-primary);
+    font-size: 1rem;
+    list-style: none;
+  }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item p, .faq-item li {
+    color: var(--cg-gray-dark);
+    line-height: 1.6;
+  }
+  .faq-item ul {
+    margin: var(--spacing-sm) 0 0;
+    padding-left: var(--spacing-lg);
+  }
+  .cta-panel__lead {
+    color: var(--cg-gray-dark);
+    margin-bottom: var(--spacing-lg);
+    font-size: 1rem;
+  }
+  @media (max-width: 768px) {
+    .faq-item { padding: var(--spacing-md); }
+  }
+</style>

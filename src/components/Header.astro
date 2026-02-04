@@ -1,0 +1,916 @@
+---
+import { COMPANY } from '../utils/constants';
+---
+
+<!-- Top Bar -->
+<div class="top-bar">
+  <div class="container">
+    <div class="top-bar-content">
+      <a href={COMPANY.phoneHref} class="top-bar-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+        </svg>
+        <span>{COMPANY.phone}</span>
+      </a>
+      
+      <a href="/contact" class="top-bar-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        </svg>
+        <span>Contact Us</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<header class="header">
+  <a href="#main-content" class="skip-to-content">Skip to content</a>
+  
+  <div class="container">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="/" class="logo-link" aria-label="Concrete Genius Home">
+        <img src="/images/logo.png" alt="Concrete Genius" class="logo" width="200" height="79" />
+      </a>
+      
+      <button 
+        class="mobile-menu-toggle" 
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        id="mobile-menu-toggle"
+      >
+        <span class="hamburger"></span>
+        <span class="hamburger"></span>
+        <span class="hamburger"></span>
+      </button>
+      
+      <div class="nav-content" id="nav-content">
+        <div class="nav-mobile-header">
+          <span class="nav-mobile-title">Menu</span>
+          <button class="nav-close" type="button" aria-label="Close menu" id="mobile-menu-close">
+            <span aria-hidden="true">✕</span>
+          </button>
+        </div>
+        <ul class="nav-links">
+          <li class="nav-item has-mega-menu">
+            <a href="/products" class="nav-link" aria-haspopup="true" aria-expanded="false" aria-controls="products-mega-menu" id="products-menu-trigger">
+              Products & Resources
+              <svg class="dropdown-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </a>
+            
+            <!-- MEGA MENU -->
+            <div class="mega-menu" id="products-mega-menu" aria-label="Products">
+              <div class="mega-menu-container">
+                <div class="mega-menu-content">
+                  
+                  <!-- Column 1: Products -->
+                  <div class="mega-menu-column">
+                    <h3 class="mega-menu-title">Products</h3>
+                    <ul class="mega-menu-list">
+                      <li>
+                        <a href="/omni-mixing-technology" class="mega-menu-item">
+                          <svg class="item-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path d="M12 6v6l4 2"></path>
+                          </svg>
+                          <div>
+                            <div class="item-title">OMNI Mixing Technology™</div>
+                            <div class="item-desc">Precision mixing, zero rejected loads.</div>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="/genius-batch-pro" class="mega-menu-item">
+                          <svg class="item-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="9" y1="9" x2="15" y2="15"></line>
+                            <line x1="15" y1="9" x2="9" y2="15"></line>
+                          </svg>
+                          <div>
+                            <div class="item-title">Genius Batch PRO</div>
+                            <div class="item-desc">Mobile batch plant, 100+ m³/hr.</div>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="/cement-silos" class="mega-menu-item">
+                          <svg class="item-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                          </svg>
+                          <div>
+                            <div class="item-title">Cement Silos</div>
+                            <div class="item-desc">Horizontal & vertical storage.</div>
+                          </div>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                  
+                  <!-- Column 2: Company & Resources -->
+                  <div class="mega-menu-column">
+                    <h3 class="mega-menu-title">Company & Resources</h3>
+                    <ul class="mega-menu-list">
+                      <li>
+                        <a href="/about" class="mega-menu-item">
+                          <svg class="item-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                          </svg>
+                          <div>
+                            <div class="item-title">About Us</div>
+                            <div class="item-desc">Our story and mission.</div>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="/faq" class="mega-menu-item">
+                          <svg class="item-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                            <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                          </svg>
+                          <div>
+                            <div class="item-title">FAQ</div>
+                            <div class="item-desc">Common questions answered.</div>
+                          </div>
+                        </a>
+                      </li>
+                      <li>
+                        <a href="/case-study" class="mega-menu-item">
+                          <svg class="item-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                            <polyline points="10 9 9 9 8 9"></polyline>
+                          </svg>
+                          <div>
+                            <div class="item-title">Case Study</div>
+                            <div class="item-desc">Real-world project results.</div>
+                          </div>
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                  
+                  <!-- Featured Content: Blog Placeholder -->
+                  <div class="mega-menu-featured">
+                    <div class="featured-card">
+                      <span class="featured-badge">Coming Soon</span>
+                      <h3 class="featured-title">Industry Insights & News</h3>
+                      <p class="featured-text">Stay updated with the latest concrete batching innovations, case studies, and best practices.</p>
+                      <a href="/blog" class="featured-link">
+                        Explore Blog
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                          <line x1="5" y1="12" x2="19" y2="12"></line>
+                          <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                      </a>
+                    </div>
+                  </div>
+                  
+                </div>
+              </div>
+            </div>
+          </li>
+          
+          <li><a href="/testimonials" class="nav-link">Testimonials</a></li>
+          <li><a href="/contact" class="nav-link">Contact Us</a></li>
+          <li><a href="/concrete-cloudops" class="nav-link">Concrete CloudOps™</a></li>
+        </ul>
+
+        <!-- Mobile / Tablet Menu -->
+        <div class="nav-mobile-sections">
+          <div class="nav-section">
+            <div class="nav-section-title">Products</div>
+            <ul class="nav-section-list">
+              <li><a href="/omni-mixing-technology">OMNI Mixing Technology™</a></li>
+              <li><a href="/genius-batch-pro">Genius Batch PRO</a></li>
+              <li><a href="/cement-silos">Cement Silos</a></li>
+            </ul>
+          </div>
+          <div class="nav-section">
+            <div class="nav-section-title">Company & Resources</div>
+            <ul class="nav-section-list">
+              <li><a href="/about">About Us</a></li>
+              <li><a href="/faq">FAQ</a></li>
+              <li><a href="/case-study">Case Study</a></li>
+              <li><a href="/blog">Blog</a></li>
+            </ul>
+          </div>
+          <div class="nav-section">
+            <div class="nav-section-title">More</div>
+            <ul class="nav-section-list">
+              <li><a href="/testimonials">Testimonials</a></li>
+              <li><a href="/contact">Contact Us</a></li>
+              <li><a href="/concrete-cloudops" class="nav-highlight">Concrete CloudOps™</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+    </nav>
+  </div>
+</header>
+
+<style>
+  /* TOP BAR */
+  .top-bar {
+    background-color: var(--cg-primary);
+    color: var(--cg-white);
+    padding: var(--spacing-xs) 0;
+  }
+  
+  .top-bar-content {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: var(--spacing-lg);
+  }
+  
+  .top-bar-link {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    color: var(--cg-white);
+    font-size: 0.875rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: opacity var(--transition-fast);
+  }
+  
+  .top-bar-link:hover {
+    opacity: 0.8;
+    text-decoration: none;
+  }
+  
+  .top-bar-link svg {
+    flex-shrink: 0;
+  }
+  
+  /* HEADER */
+  .header {
+    background-color: var(--cg-white);
+    border-bottom: 1px solid #e5e7eb;
+    position: sticky;
+    top: 0;
+    z-index: 90;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  }
+  
+  .skip-to-content {
+    position: absolute;
+    left: -9999px;
+    z-index: 999;
+    padding: var(--spacing-sm) var(--spacing-md);
+    background-color: var(--cg-primary);
+    color: var(--cg-white);
+    text-decoration: none;
+  }
+  
+  .skip-to-content:focus {
+    left: 50%;
+    transform: translateX(-50%);
+    top: var(--spacing-sm);
+  }
+  
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--spacing-sm) 0;
+    gap: var(--spacing-lg);
+  }
+  
+  .logo-link {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+  }
+  
+  .logo {
+    height: 70px;
+    width: auto;
+  }
+  
+  .mobile-menu-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    padding: var(--spacing-xs);
+    background: none;
+    border: none;
+    cursor: pointer;
+    z-index: 101;
+  }
+  
+  .hamburger {
+    width: 25px;
+    height: 3px;
+    background-color: var(--cg-primary);
+    transition: all var(--transition-fast);
+    border-radius: 2px;
+  }
+  
+  .nav-content {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-lg);
+  }
+  
+  .nav-mobile-header {
+    display: none;
+  }
+  
+  .nav-mobile-sections {
+    display: none;
+  }
+  
+  .nav-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity var(--transition-fast), visibility var(--transition-fast);
+    z-index: 100;
+  }
+  
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .nav-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+  
+  .nav-link {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    color: var(--cg-gray-dark);
+    font-weight: 600;
+    font-size: 1rem;
+    padding: var(--spacing-sm) var(--spacing-md);
+    transition: color var(--transition-fast);
+    position: relative;
+  }
+
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    left: var(--spacing-md);
+    right: var(--spacing-md);
+    bottom: 6px;
+    height: 2px;
+    background: var(--cg-accent);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform var(--transition-fast);
+    border-radius: 2px;
+  }
+  
+  .nav-link:hover,
+  .nav-link:focus {
+    color: var(--cg-primary);
+    text-decoration: none;
+  }
+
+  .nav-link:hover::after,
+  .nav-link:focus::after {
+    transform: scaleX(1);
+  }
+  
+  .dropdown-icon {
+    transition: transform var(--transition-fast);
+  }
+  
+  .has-mega-menu:hover .dropdown-icon {
+    transform: rotate(180deg);
+  }
+  
+  /* MEGA MENU STYLES - Centered on viewport, JS-controlled for reliable hover */
+  .mega-menu {
+    position: fixed;
+    top: var(--mega-menu-top, 125px);
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(1200px, 96vw);
+    max-width: 1200px;
+    background-color: var(--cg-white);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+    border-radius: 0 0 12px 12px;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.2s ease, visibility 0.2s ease;
+    z-index: 99;
+  }
+  
+  /* Invisible bridge: no dead zone between trigger and dropdown (best practice) */
+  .mega-menu::before {
+    content: '';
+    position: absolute;
+    bottom: 100%;
+    left: 0;
+    right: 0;
+    height: 16px;
+  }
+  
+  /* Show when open (JS class) or hover - so menu stays open while moving to it */
+  .has-mega-menu:hover .mega-menu,
+  .has-mega-menu.mega-menu-open .mega-menu,
+  .mega-menu:hover {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+  
+  .has-mega-menu.mega-menu-open .mega-menu {
+    top: var(--mega-menu-top, 125px);
+  }
+  
+  .mega-menu-container {
+    padding: var(--spacing-xl);
+  }
+  
+  .mega-menu-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.2fr;
+    gap: var(--spacing-xl);
+  }
+  
+  .mega-menu-column {
+    border-right: 1px solid var(--cg-light);
+    padding-right: var(--spacing-lg);
+  }
+  
+  .mega-menu-column:last-of-type {
+    border-right: none;
+  }
+  
+  .mega-menu-title {
+    font-size: 0.875rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--cg-gray);
+    margin-bottom: var(--spacing-md);
+    font-family: var(--font-family-base);
+  }
+  
+  .mega-menu-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+  }
+  
+  .mega-menu-item {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-sm);
+    border-radius: 6px;
+    transition: background-color var(--transition-fast);
+    text-decoration: none;
+  }
+  
+  .mega-menu-item:hover {
+    background-color: var(--cg-light);
+    text-decoration: none;
+  }
+  
+  .item-icon {
+    flex-shrink: 0;
+    color: var(--cg-accent);
+    margin-top: 2px;
+  }
+  
+  .item-title {
+    font-weight: 600;
+    color: var(--cg-primary);
+    margin-bottom: 0.125rem;
+    font-size: 0.95rem;
+  }
+  
+  .item-desc {
+    font-size: 0.875rem;
+    color: var(--cg-gray);
+    line-height: 1.4;
+  }
+  
+  /* FEATURED CARD */
+  .mega-menu-featured {
+    padding-left: var(--spacing-lg);
+  }
+  
+  .featured-card {
+    background: linear-gradient(135deg, var(--cg-primary) 0%, var(--cg-primary-dark) 100%);
+    padding: var(--spacing-xl);
+    border-radius: 12px;
+    color: var(--cg-white);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+  }
+  
+  .featured-badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--cg-accent);
+    margin-bottom: var(--spacing-xs);
+  }
+  
+  .featured-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--cg-white);
+    line-height: 1.2;
+    margin-bottom: 0;
+  }
+  
+  .featured-text {
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.6;
+    margin-bottom: auto;
+  }
+  
+  .featured-link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    color: var(--cg-white);
+    font-weight: 600;
+    text-decoration: none;
+    transition: gap var(--transition-fast);
+  }
+  
+  .featured-link:hover {
+    gap: var(--spacing-sm);
+    text-decoration: none;
+  }
+  
+  .featured-link svg {
+    transition: transform var(--transition-fast);
+  }
+  
+  .featured-link:hover svg {
+    transform: translateX(4px);
+  }
+  
+  /* Mobile Styles */
+  @media (max-width: 1024px) {
+    .top-bar {
+      padding: var(--spacing-xs) 0;
+    }
+    
+    .top-bar-content {
+      gap: var(--spacing-md);
+      font-size: 0.8125rem;
+    }
+    
+    .top-bar-link span {
+      display: none;
+    }
+    
+    .mobile-menu-toggle {
+      display: flex;
+    }
+    
+    .nav-content {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: min(360px, 88vw);
+      height: 100vh;
+      background-color: var(--cg-white);
+      flex-direction: column;
+      align-items: stretch;
+      padding: var(--spacing-lg);
+      box-shadow: -4px 0 20px rgba(0, 0, 0, 0.15);
+      transition: right var(--transition-base);
+      gap: var(--spacing-md);
+      overflow-y: auto;
+      z-index: 101;
+    }
+    
+    .nav-content.active {
+      right: 0;
+    }
+    
+    .nav-backdrop.active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .nav-mobile-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: var(--spacing-sm);
+      border-bottom: 1px solid var(--cg-light);
+    }
+    
+    .nav-mobile-title {
+      font-weight: 700;
+      color: var(--cg-primary);
+      font-size: 1rem;
+    }
+    
+    .nav-close {
+      background: none;
+      border: none;
+      font-size: 1.25rem;
+      color: var(--cg-primary);
+      padding: var(--spacing-xs);
+      cursor: pointer;
+    }
+    
+    .nav-links {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0;
+    }
+    
+    .nav-link {
+      padding: var(--spacing-md);
+      border-bottom: 1px solid var(--cg-light);
+      justify-content: space-between;
+      font-size: 1.05rem;
+    }
+
+    /* Mobile-only sections */
+    .nav-links {
+      display: none;
+    }
+    .nav-mobile-sections {
+      display: grid;
+      gap: var(--spacing-lg);
+      padding-top: var(--spacing-md);
+    }
+    .nav-section-title {
+      font-size: 1rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--cg-gray);
+      margin-bottom: var(--spacing-xs);
+    }
+    .nav-section-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: var(--spacing-sm);
+    }
+    .nav-section-list a {
+      color: var(--cg-gray-dark);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      display: block;
+      padding: 0.5rem 0;
+      border-bottom: 1px solid var(--cg-light);
+    }
+    .nav-section-list a:hover {
+      color: var(--cg-primary);
+    }
+    .nav-highlight {
+      color: var(--cg-white) !important;
+      background: var(--cg-primary);
+      border-radius: 8px;
+      padding: 0.5rem 1.25rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: fit-content;
+      border: none !important;
+    }
+    
+    .phone-link {
+      justify-content: center;
+      margin-top: var(--spacing-lg);
+    }
+    
+    /* Mobile Mega Menu (hidden; use sections instead) */
+    .mega-menu {
+      position: static;
+      transform: none;
+      width: 100%;
+      max-width: none;
+      box-shadow: none;
+      border-radius: 0;
+      margin-top: 0;
+      background-color: var(--cg-light);
+      display: none;
+    }
+    
+    .has-mega-menu:hover .mega-menu {
+      opacity: 0;
+      visibility: hidden;
+    }
+    
+    .has-mega-menu.active .mega-menu {
+      opacity: 1;
+      visibility: visible;
+      display: block;
+    }
+    
+    .mega-menu-container {
+      padding: var(--spacing-md);
+    }
+    
+    .mega-menu-content {
+      grid-template-columns: 1fr;
+      gap: var(--spacing-lg);
+    }
+    
+    .mega-menu-column {
+      border-right: none;
+      border-bottom: 1px solid var(--cg-gray-light);
+      padding-right: 0;
+      padding-bottom: var(--spacing-md);
+    }
+    
+    /* Mobile: show products only in mega menu */
+    .mega-menu-column:nth-of-type(2),
+    .mega-menu-featured {
+      display: none;
+    }
+    
+    /* Hamburger Animation */
+    .mobile-menu-toggle[aria-expanded="true"] .hamburger:nth-child(1) {
+      transform: rotate(45deg) translate(7px, 7px);
+    }
+    
+    .mobile-menu-toggle[aria-expanded="true"] .hamburger:nth-child(2) {
+      opacity: 0;
+    }
+    
+    .mobile-menu-toggle[aria-expanded="true"] .hamburger:nth-child(3) {
+      transform: rotate(-45deg) translate(7px, -7px);
+    }
+  }
+</style>
+
+<script>
+  // Mega menu: best practices - delay before close, no dead zone, click-outside to close
+  (function() {
+    const header = document.querySelector('.header');
+    const megaTrigger = document.querySelector('.has-mega-menu');
+    const megaMenu = document.querySelector('.has-mega-menu .mega-menu');
+    
+    if (!header || !megaTrigger || !megaMenu) return;
+    
+    const CLOSE_DELAY_MS = 250;
+    let closeTimer = null;
+    
+    function setMegaMenuTop() {
+      const rect = header.getBoundingClientRect();
+      header.style.setProperty('--mega-menu-top', rect.bottom + 'px');
+    }
+    
+    const triggerLink = megaTrigger.querySelector('.nav-link');
+    
+    function open() {
+      if (closeTimer !== null) {
+        clearTimeout(closeTimer);
+        closeTimer = null;
+      }
+      setMegaMenuTop();
+      megaTrigger.classList.add('mega-menu-open');
+      if (triggerLink) triggerLink.setAttribute('aria-expanded', 'true');
+    }
+    
+    function close() {
+      closeTimer = null;
+      megaTrigger.classList.remove('mega-menu-open');
+      if (triggerLink) triggerLink.setAttribute('aria-expanded', 'false');
+    }
+    
+    function scheduleClose() {
+      if (closeTimer !== null) return;
+      closeTimer = window.setTimeout(close, CLOSE_DELAY_MS);
+    }
+    
+    function isInsideTriggerOrMenu(target) {
+      if (!target || !(target instanceof Node)) return false;
+      return megaTrigger.contains(target) || megaMenu.contains(target);
+    }
+    
+    megaTrigger.addEventListener('mouseenter', open);
+    megaTrigger.addEventListener('mouseleave', (e) => {
+      if (isInsideTriggerOrMenu(e.relatedTarget)) return;
+      scheduleClose();
+    });
+    
+    megaMenu.addEventListener('mouseenter', open);
+    megaMenu.addEventListener('mouseleave', (e) => {
+      if (isInsideTriggerOrMenu(e.relatedTarget)) return;
+      scheduleClose();
+    });
+    
+    document.addEventListener('click', (e) => {
+      const target = e.target;
+      if (!isInsideTriggerOrMenu(target)) close();
+    });
+    
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && megaTrigger.classList.contains('mega-menu-open')) close();
+    });
+    
+    window.addEventListener('resize', () => {
+      setMegaMenuTop();
+      if (!megaTrigger.classList.contains('mega-menu-open')) return;
+      setMegaMenuTop();
+    });
+    
+    setMegaMenuTop();
+  })();
+  
+  // Mobile menu toggle
+  const toggle = document.getElementById('mobile-menu-toggle');
+  const closeBtn = document.getElementById('mobile-menu-close');
+  const navContent = document.getElementById('nav-content');
+  const backdrop = document.getElementById('nav-backdrop');
+  
+  if (toggle && navContent) {
+    function closeMenu() {
+      toggle.setAttribute('aria-expanded', 'false');
+      navContent.classList.remove('active');
+      if (backdrop) backdrop.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    function openMenu() {
+      toggle.setAttribute('aria-expanded', 'true');
+      navContent.classList.add('active');
+      if (backdrop) backdrop.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    toggle.addEventListener('click', () => {
+      const isExpanded = toggle.getAttribute('aria-expanded') === 'true';
+      if (isExpanded) {
+        closeMenu();
+      } else {
+        openMenu();
+      }
+    });
+    
+    if (closeBtn) {
+      closeBtn.addEventListener('click', closeMenu);
+    }
+    
+    if (backdrop) {
+      backdrop.addEventListener('click', closeMenu);
+    }
+    
+    // Close menu when clicking outside
+    document.addEventListener('click', (e) => {
+      const target = e.target as Node;
+      if (!toggle.contains(target) && !navContent.contains(target)) {
+        closeMenu();
+      }
+    });
+    
+    // Close menu when clicking on a link
+    navContent.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        closeMenu();
+      });
+    });
+    
+    // Mobile: Toggle mega menu on click
+    const megaMenuItem = navContent.querySelector('.has-mega-menu');
+    if (megaMenuItem) {
+      const megaLink = megaMenuItem.querySelector('.nav-link');
+      if (megaLink) {
+        megaLink.addEventListener('click', (e) => {
+          if (window.innerWidth <= 1024) {
+            e.preventDefault();
+            megaMenuItem.classList.toggle('active');
+          }
+        });
+      }
+    }
+  }
+</script>

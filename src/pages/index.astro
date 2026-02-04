@@ -1,11 +1,551 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
-<Layout>
-	<Welcome />
-</Layout>
+<BaseLayout 
+  title="Mobile On-Site Concrete Batching | Concrete Genius" 
+  description="Skip plant queues and redeliveries. Portable on-site batching with mix-by-spec control so crews never stall."
+  image="/images/omni/omni-mixer-hero.png">
+  
+  <main class="page page--home">
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        pageType: "home",
+        pageCategory: "marketing"
+      });
+    </script>
+    
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero__content grid grid-2">
+          <div class="hero__text reveal">
+            <span class="hero__badge">Mobile On-Site Batching</span>
+            <h1>Fast, On-Demand Mobile Concrete Batching on Your Jobsite</h1>
+            <p class="hero__lead">Skip plant queues and redeliveries. Our portable batching system sets up in hours and produces mix-by-spec continuously so crews never stall.</p>
+            
+            <div class="hero__badges">
+              <span class="badge">No plant bottlenecks</span>
+              <span class="badge">Fewer trucks</span>
+              <span class="badge">Less waste</span>
+            </div>
+            
+            <div class="hero__cta-row">
+              <a class="cta cta--primary" href="/contact">Request Pricing</a>
+              <a class="cta cta--secondary" href="/case-study">View a Case Study</a>
+            </div>
+            
+            <div class="hero__pills">
+              <span class="pill">DOT / Infrastructure</span>
+              <span class="pill">Industrial Slabs</span>
+              <span class="pill">Remote Sites</span>
+              <span class="pill">Repair & Night Work</span>
+            </div>
+          </div>
+          
+          <figure class="hero__media reveal">
+            <img 
+              src="https://concretegenius.com/wp-content/uploads/2025/03/concretegenius_truck.png" 
+              alt="Concrete Genius Mobile On-Site Batching Truck"
+              loading="eager">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST INDICATORS -->
+    <section class="trust-section">
+      <div class="container">
+        <div class="trust-grid">
+          <div class="trust-item reveal">
+            <div class="trust-number">11+</div>
+            <div class="trust-label">Years in Operation</div>
+          </div>
+          <div class="trust-item reveal">
+            <div class="trust-number">0</div>
+            <div class="trust-label">Rejected Loads</div>
+          </div>
+          <div class="trust-item reveal">
+            <div class="trust-number">100%</div>
+            <div class="trust-label">Made in Canada</div>
+          </div>
+          <div class="trust-item reveal">
+            <div class="trust-number">24/7</div>
+            <div class="trust-label">Support Available</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VALUE PROPOSITIONS -->
+    <section class="main-content">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <h2>Why Choose On-Site Batching?</h2>
+          <p class="lead">Three reasons contractors switch to mobile batching</p>
+        </div>
+        
+        <div class="features-grid grid grid-3">
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <h3>Produce on site</h3>
+            <p class="muted">Avoid plant lines and traffic. Crews keep moving; trucks do fewer loops, schedules compress.</p>
+          </article>
+          
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+            </div>
+            <h3>Mix by spec</h3>
+            <p class="muted">Tight tolerances with continuous QA. Reduce re-queues, redeliveries and waste by up to 20%.</p>
+          </article>
+          
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polyline>
+              </svg>
+            </div>
+            <h3>Set up fast</h3>
+            <p class="muted">30 minute setup typical. Pour continuously with fewer cold joints and better finishes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS + QUOTE -->
+    <section class="main-content section--stats">
+      <div class="container">
+        <div class="grid grid-2">
+          <div class="stats-panel reveal">
+            <h2>Proven Performance</h2>
+            <div class="stats-grid">
+              <div class="stat">
+                <div class="stat__number num" data-count="600">600</div>
+                <div class="stat__label muted">m³ continuous pour</div>
+              </div>
+              <div class="stat">
+                <div class="stat__number num" data-count="30">30</div>
+                <div class="stat__label muted">minute setup</div>
+              </div>
+              <div class="stat">
+                <div class="stat__number num" data-count="20">20</div>
+                <div class="stat__label muted">% less waste</div>
+              </div>
+              <div class="stat">
+                <div class="stat__number num" data-count="0">0</div>
+                <div class="stat__label muted">plant delays</div>
+              </div>
+            </div>
+            
+            <div class="divider"></div>
+            
+            <blockquote class="quote">
+              <p>"On-site batching kept crews moving. No waiting on trucks, no guessing on consistency. We finished ahead of schedule."</p>
+              <cite class="muted">Project Superintendent — GC Partner</cite>
+            </blockquote>
+          </div>
+          
+          <figure class="reveal">
+            <img 
+              src="https://concretegenius.com/wp-content/uploads/2025/10/shared-image-7.jpeg" 
+              alt="Concrete Genius Mobile On-Site Batching"
+              class="img-rounded"
+              loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="main-content products-showcase">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <h2>Our Technology</h2>
+          <p class="lead">Engineered for precision, built for the field</p>
+        </div>
+        
+        <div class="products-grid grid grid-3">
+          <a href="/omni-mixing-technology" class="product-showcase-card reveal">
+            <div class="product-number">01</div>
+            <h3>OMNI Mixing Technology™</h3>
+            <p class="muted">Precision mixing with closed-loop control. Zero rejected loads in 11+ years.</p>
+            <span class="product-link">
+              Learn More
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </span>
+          </a>
+          
+          <a href="/genius-batch-pro" class="product-showcase-card reveal">
+            <div class="product-number">02</div>
+            <h3>Genius Batch PRO</h3>
+            <p class="muted">Mobile batch plant delivering 100+ m³/hr. Set up in 2 hours, pour all day.</p>
+            <span class="product-link">
+              Learn More
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </span>
+          </a>
+          
+          <a href="/cement-silos" class="product-showcase-card reveal">
+            <div class="product-number">03</div>
+            <h3>Cement Silos</h3>
+            <p class="muted">Horizontal & vertical models. Stackable, portable, and built to last.</p>
+            <span class="product-link">
+              Learn More
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCT SNAPSHOT -->
+    <section class="main-content">
+      <div class="container">
+        <div class="grid grid-2">
+          <div class="reveal">
+            <h2>What you get</h2>
+            <ul class="feature-list muted">
+              <li>Portable batching plant with integrated controls</li>
+              <li>High-accuracy aggregate & cement metering</li>
+              <li>Real-time water/cement ratio control</li>
+              <li>Rapid mobilization, minimal site footprint</li>
+              <li>Spec reporting for every load</li>
+              <li>Full technical support and training</li>
+            </ul>
+            
+            <div class="cta-row">
+              <a class="cta cta--primary" href="/contact">Get a Spec Sheet</a>
+              <a class="cta cta--secondary" href="/products">View All Products</a>
+            </div>
+          </div>
+          
+          <div class="specs-panel reveal">
+            <h2>Typical Specs</h2>
+            <div class="specs-grid">
+              <div class="stat">
+                <div class="stat__number">60–90</div>
+                <div class="stat__label muted">m³/hr output</div>
+              </div>
+              <div class="stat">
+                <div class="stat__number">±1%</div>
+                <div class="stat__label muted">metering accuracy</div>
+              </div>
+              <div class="stat">
+                <div class="stat__number">30 m</div>
+                <div class="stat__label muted">setup time</div>
+              </div>
+              <div class="stat">
+                <div class="stat__number">6-7</div>
+                <div class="stat__label muted">small crew</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEDIA GALLERY -->
+    <section class="main-content section--media">
+      <div class="container">
+        <div class="reveal">
+          <h2>On-site in action</h2>
+          <p class="lead">See how our systems perform in real-world conditions</p>
+          
+          <div class="video-wrapper">
+            <div class="video-16x9">
+              <iframe
+                src="https://www.youtube.com/embed/0zdGWOyyNns?rel=0&modestbranding=1"
+                title="On-site batching — Concrete Genius"
+                loading="lazy"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+              </iframe>
+            </div>
+          </div>
+          
+          <div class="media-grid grid grid-2">
+            <figure class="media-card">
+              <img 
+                src="https://concretegenius.com/wp-content/uploads/2025/05/omni-mixer-2.png" 
+                alt="Omni Mixer portable batching unit — control and metering system"
+                loading="lazy">
+            </figure>
+            <figure class="media-card">
+              <img 
+                src="https://concretegenius.com/wp-content/uploads/2025/10/476228675_608475328602229_6176705827101849450_n.jpg" 
+                alt="Crew finishing slab during continuous on-site batching"
+                loading="lazy">
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-panel reveal text-center">
+          <span class="hero__badge">Ready to talk</span>
+          <h2>Get pricing or ask about availability</h2>
+          <p class="muted">Tell us about your next pour. We'll share specs and a fast cost estimate.</p>
+          <div class="cta-row" style="justify-content: center;">
+            <a class="cta cta--primary" href="/contact">Request Pricing</a>
+            <a class="cta cta--secondary" href="tel:1-780-675-9819">Call 780-675-9819</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Floating CTA -->
+  <a class="float-cta" href="/contact" aria-label="Request Pricing">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M5 12h14M13 5l7 7-7 7" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+    <span>Request Pricing</span>
+  </a>
+
+  <script>
+  (function(){
+    function init(){
+      const root = document.querySelector('.page--home');
+      if(!root) return;
+
+      const counters = root.querySelectorAll('.num[data-count]');
+      const reveals = root.querySelectorAll('.reveal');
+
+      // Reveal on scroll
+      const revealIO = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if(entry.isIntersecting){
+            entry.target.classList.add('on');
+            revealIO.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      reveals.forEach(el => revealIO.observe(el));
+
+      // Counter animation on scroll
+      const counterIO = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if(entry.isIntersecting){
+            const el = entry.target;
+            const target = +el.dataset.count;
+            let current = 0;
+            const step = Math.ceil(target / 60);
+            
+            const update = () => {
+              current += step;
+              if(current > target) current = target;
+              el.textContent = current.toLocaleString();
+              if(current < target) requestAnimationFrame(update);
+            };
+            
+            update();
+            counterIO.unobserve(el);
+          }
+        });
+      }, { threshold: 0.4 });
+
+      counters.forEach(el => counterIO.observe(el));
+    }
+
+    if(document.readyState === 'loading'){
+      document.addEventListener('DOMContentLoaded', init);
+    } else {
+      init();
+    }
+  })();
+  </script>
+
+</BaseLayout>
+
+<style>
+  /* Trust Section */
+  .trust-section {
+    padding: 2rem 0;
+    background-color: var(--cg-white);
+    border-bottom: 1px solid #e5e7eb;
+  }
+  
+  .trust-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-xl);
+  }
+  
+  .trust-item {
+    text-align: center;
+    padding: var(--spacing-md);
+  }
+  
+  .trust-number {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--cg-accent);
+    font-family: var(--font-family-heading);
+    line-height: 1;
+    margin-bottom: var(--spacing-xs);
+  }
+  
+  .trust-label {
+    font-size: 0.875rem;
+    color: var(--cg-gray);
+    font-weight: 600;
+  }
+  
+  /* Section Headers */
+  .section-header {
+    margin-bottom: var(--spacing-2xl);
+  }
+  
+  .section-header h2 {
+    margin-bottom: var(--spacing-sm);
+  }
+  
+  .section-header .lead {
+    margin: 0 auto;
+  }
+  
+  /* Feature Cards with Icons */
+  .feature-icon {
+    width: 64px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--cg-accent), var(--cg-accent-dark));
+    border-radius: 12px;
+    margin-bottom: var(--spacing-md);
+    color: var(--cg-white);
+  }
+  
+  .feature-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: var(--spacing-sm);
+  }
+  
+  /* Products Showcase */
+  .products-showcase {
+    background: linear-gradient(to bottom, var(--cg-white), var(--cg-light));
+    padding: var(--spacing-2xl) 0;
+  }
+  
+  .products-grid {
+    margin-top: var(--spacing-xl);
+  }
+  
+  .product-showcase-card {
+    display: flex;
+    flex-direction: column;
+    padding: var(--spacing-xl);
+    background-color: var(--cg-white);
+    border-radius: 12px;
+    border: 2px solid transparent;
+    transition: all var(--transition-base);
+    text-decoration: none;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .product-showcase-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--cg-accent), var(--cg-accent-dark));
+    transform: scaleX(0);
+    transition: transform var(--transition-base);
+  }
+  
+  .product-showcase-card:hover {
+    border-color: var(--cg-accent);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    transform: translateY(-4px);
+    text-decoration: none;
+  }
+  
+  .product-showcase-card:hover::before {
+    transform: scaleX(1);
+  }
+  
+  .product-number {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: var(--cg-accent);
+    margin-bottom: var(--spacing-sm);
+    font-family: var(--font-family-heading);
+  }
+  
+  .product-showcase-card h3 {
+    font-size: 1.5rem;
+    color: var(--cg-primary);
+    margin-bottom: var(--spacing-sm);
+  }
+  
+  .product-showcase-card p {
+    flex-grow: 1;
+    margin-bottom: var(--spacing-md);
+  }
+  
+  .product-link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    color: var(--cg-primary);
+    font-weight: 600;
+    font-size: 0.9375rem;
+    transition: gap var(--transition-fast);
+  }
+  
+  .product-showcase-card:hover .product-link {
+    gap: var(--spacing-sm);
+  }
+  
+  /* Responsive */
+  @media (max-width: 992px) {
+    .trust-grid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: var(--spacing-lg);
+    }
+    
+    .products-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  @media (max-width: 640px) {
+    .trust-grid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: var(--spacing-md);
+    }
+    
+    .trust-number {
+      font-size: 2rem;
+    }
+  }
+</style>

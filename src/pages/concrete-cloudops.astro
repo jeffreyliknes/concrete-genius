@@ -1,0 +1,357 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { PRODUCTS } from '../utils/constants';
+---
+
+<BaseLayout 
+  title="Concrete CloudOps™ | Real-Time Monitoring Platform"
+  description="Real-time monitoring and control for Concrete Genius mixers with GPS tracking, remote monitoring, and paperless tickets."
+  image="/images/logo.png">
+  <main class="page page--cloudops">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero__content grid grid-2">
+          <div class="hero__text reveal">
+            <span class="hero__badge">Concrete CloudOps™</span>
+            <h1>Complete Control, Real-Time Visibility</h1>
+            <p class="hero__lead">Real-time monitoring and control platform that gives you complete visibility into your concrete operations. Manage your Concrete Genius mixers with ease from anywhere.</p>
+            <div class="hero__cta-row">
+              <a class="cta cta--primary" href={PRODUCTS.cloudOps.loginUrl}>Customer Login</a>
+              <a class="cta cta--secondary" href="/contact">Request a Demo</a>
+            </div>
+          </div>
+          <div class="hero__media hero__media--video reveal">
+            <div class="video-16x9">
+              <iframe
+                src="https://www.youtube.com/embed/FNpiZAF_ERs"
+                title="Concrete CloudOps Overview"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OVERVIEW -->
+    <section class="main-content">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <h2>One Platform for Every Mix</h2>
+          <p class="lead">Track location, monitor specifications, review historical performance, and manage mix designs—all from one powerful platform.</p>
+        </div>
+        <div class="overview-grid">
+          <article class="overview-card reveal">
+            <div class="feature-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <h3>Real-time Monitoring</h3>
+            <p class="muted">See batch performance as it happens and verify specs before the truck leaves the jobsite.</p>
+          </article>
+          <article class="overview-card reveal">
+            <div class="feature-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M3 3v18h18"></path>
+                <path d="m19 9-5 5-4-4-3 3"></path>
+              </svg>
+            </div>
+            <h3>Performance History</h3>
+            <p class="muted">Capture every pour for compliance, analysis, and continuous improvement.</p>
+          </article>
+          <article class="overview-card reveal">
+            <div class="feature-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <circle cx="12" cy="15" r="3"></circle>
+              </svg>
+            </div>
+            <h3>Paperless Tickets</h3>
+            <p class="muted">Digital delivery tickets with complete batch details—no more paper or missing records.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURE HIGHLIGHTS -->
+    <section class="main-content section--dark">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <h2>Platform Features</h2>
+          <p class="lead">Purpose-built tools for operators, managers, and quality teams</p>
+        </div>
+        <div class="features-grid grid grid-3">
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <h3>GPS Tracking</h3>
+            <p class="muted">Real-time location tracking for all your mixers. Know exactly where each unit is at any given moment.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+              </svg>
+            </div>
+            <h3>Remote Monitoring</h3>
+            <p class="muted">Monitor ongoing batches in real time. See concrete specifications as they're being produced.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+                <polyline points="10 9 9 9 8 9"></polyline>
+              </svg>
+            </div>
+            <h3>Mix Design Management</h3>
+            <p class="muted">Save, lock, and recall approved mix designs with role-based access and tolerance enforcement.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="8" x2="12" y2="12"></line>
+                <line x1="12" y1="16" x2="12.01" y2="16"></line>
+              </svg>
+            </div>
+            <h3>Calibration Tracking</h3>
+            <p class="muted">Automated calibration reminders and complete calibration history for regulatory compliance.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <line x1="19" y1="8" x2="19" y2="14"></line>
+                <line x1="22" y1="11" x2="16" y2="11"></line>
+              </svg>
+            </div>
+            <h3>Dispatching Integration</h3>
+            <p class="muted">Streamline job assignments and track job status from dispatch to completion.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3>Quality Control Logs</h3>
+            <p class="muted">Exportable QC logs for DOT/owner transparency and internal compliance verification.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFITS -->
+    <section class="main-content">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <h2>Benefits for Your Team</h2>
+          <p class="lead">Built for operators, managers, and quality teams</p>
+        </div>
+        <div class="benefits-columns">
+          <div class="benefit-column reveal">
+            <h3>For Operators</h3>
+            <ul class="benefit-list">
+              <li>Real-time data at your fingertips</li>
+              <li>Intuitive docking interface</li>
+              <li>Instant mix design recall</li>
+              <li>Automated quality checks</li>
+              <li>Easy troubleshooting guidance</li>
+            </ul>
+          </div>
+          <div class="benefit-column reveal">
+            <h3>For Owners & Managers</h3>
+            <ul class="benefit-list">
+              <li>Complete operational transparency</li>
+              <li>Remote fleet monitoring</li>
+              <li>Compliance documentation</li>
+              <li>Cost tracking and analysis</li>
+              <li>Predictive maintenance alerts</li>
+            </ul>
+          </div>
+          <div class="benefit-column reveal">
+            <h3>For Quality Teams</h3>
+            <ul class="benefit-list">
+              <li>Batch-by-batch QC records</li>
+              <li>Automated deviation alerts</li>
+              <li>Traceability for every pour</li>
+              <li>Statistical process control</li>
+              <li>Exportable reports for clients</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTEGRATION -->
+    <section class="main-content section--stats">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <h2>Integrated with Your Equipment</h2>
+          <p class="lead">CloudOps™ works seamlessly with OMNI Mixer and Genius Batch PRO systems. Every batch, every adjustment, every data point—captured automatically and available instantly.</p>
+        </div>
+        <div class="integration-products">
+          <div class="integration-product reveal">
+            <h4>OMNI Mixer</h4>
+            <p>Full telemetry integration with real-time feedback control monitoring.</p>
+          </div>
+          <div class="integration-product reveal">
+            <h4>Genius Batch PRO</h4>
+            <p>Complete batch plant monitoring with multi-mixer coordination.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-panel reveal text-center">
+          <span class="hero__badge">Experience CloudOps™</span>
+          <h2>See It in Action</h2>
+          <p class="cta-panel__lead">Request a demo to see how CloudOps™ can transform your operations with real-time visibility and control.</p>
+          <div class="cta-actions">
+            <a class="cta cta--primary" href="/contact">Request a Demo</a>
+            <a class="cta cta--secondary" href={PRODUCTS.cloudOps.loginUrl}>Customer Login</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+  (function(){
+    function init(){
+      const root = document.querySelector('.page--cloudops');
+      if(!root) return;
+      const reveals = root.querySelectorAll('.reveal');
+      const revealIO = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if(entry.isIntersecting){ entry.target.classList.add('on'); revealIO.unobserve(entry.target); }
+        });
+      }, { threshold: 0.12 });
+      reveals.forEach(el => revealIO.observe(el));
+    }
+    document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', init) : init();
+  })();
+  </script>
+</BaseLayout>
+
+<style>
+  .hero__media--video .video-16x9 {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+  }
+  .section-header .lead { margin: 0 auto; }
+  .overview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-xl);
+  }
+  .overview-card {
+    background: var(--cg-white);
+    border-radius: 12px;
+    padding: var(--spacing-lg);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+  }
+  .features-grid { gap: var(--spacing-lg); margin-top: var(--spacing-xl); }
+  .feature-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--cg-accent), var(--cg-accent-dark));
+    color: var(--cg-white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: var(--spacing-md);
+  }
+  .feature-card h3, .overview-card h3 { color: var(--cg-primary); margin-bottom: var(--spacing-sm); }
+  .feature-card .muted, .overview-card .muted { margin: 0; }
+  .benefits-columns {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-xl);
+  }
+  .benefit-column {
+    padding: var(--spacing-lg);
+    background-color: var(--cg-white);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+  }
+  .benefit-column h3 {
+    color: var(--cg-primary);
+    margin-bottom: var(--spacing-md);
+    padding-bottom: var(--spacing-xs);
+    border-bottom: 3px solid var(--cg-accent);
+  }
+  .benefit-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+    list-style: none;
+  }
+  .benefit-list li {
+    padding-left: var(--spacing-md);
+    position: relative;
+    color: var(--cg-gray-dark);
+  }
+  .benefit-list li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--cg-accent);
+    font-weight: 700;
+  }
+  .integration-products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-xl);
+  }
+  .integration-product {
+    padding: var(--spacing-lg);
+    background-color: var(--cg-white);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+  }
+  .integration-product h4 {
+    color: var(--cg-primary);
+    font-size: 1.25rem;
+    margin-bottom: var(--spacing-sm);
+  }
+  .integration-product p { margin: 0; color: var(--cg-gray-dark); }
+  .cta-panel__lead {
+    color: var(--cg-gray-dark);
+    margin-bottom: var(--spacing-lg);
+    font-size: 1rem;
+  }
+  .cta-actions {
+    display: flex;
+    gap: var(--spacing-md);
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  @media (max-width: 768px) {
+    .features-grid { grid-template-columns: 1fr; }
+    .benefits-columns { grid-template-columns: 1fr; }
+    .cta-actions { flex-direction: column; align-items: stretch; }
+  }
+</style>

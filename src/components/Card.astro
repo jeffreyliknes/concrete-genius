@@ -1,0 +1,31 @@
+---
+interface Props {
+  class?: string;
+  href?: string;
+}
+
+const { class: className = '', href } = Astro.props;
+const classes = `card ${className}`.trim();
+---
+
+{href ? (
+  <a href={href} class={`${classes} card-link`}>
+    <slot />
+  </a>
+) : (
+  <div class={classes}>
+    <slot />
+  </div>
+)}
+
+<style>
+  .card-link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  .card-link:hover {
+    text-decoration: none;
+  }
+</style>

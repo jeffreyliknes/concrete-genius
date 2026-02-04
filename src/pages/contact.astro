@@ -1,0 +1,299 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { COMPANY } from '../utils/constants';
+---
+
+<BaseLayout 
+  title="Contact Concrete Genius | Get in Touch"
+  description="Contact Concrete Genius for pricing, specs, and support. Direct access to our founders."
+  image="/images/logo.png">
+  <main class="page page--contact">
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        pageType: "contact",
+        pageCategory: "lead-gen",
+        formSource: "contact"
+      });
+    </script>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero__content grid grid-2">
+          <div class="hero__text reveal">
+            <span class="hero__badge">Contact</span>
+            <h1>Give Us A Shout</h1>
+            <p class="hero__lead">Drop us a message using the form below or give us a call. You'll be in direct contact with our founders—we'll answer any and all concrete questions you've got.</p>
+            <div class="hero__cta-row">
+              <a class="cta cta--primary" href="#contact-form">Send a Message</a>
+              <a class="cta cta--secondary" href="#contact-details">Contact Details</a>
+            </div>
+          </div>
+          <div class="hero__media hero__media--panel reveal">
+            <div class="contact-panel">
+              <h3>Fast Response</h3>
+              <p class="muted">Tell us about your project and we'll recommend the best-fit setup quickly.</p>
+              <div class="contact-panel__stats">
+                <div>
+                  <span class="stat">11+</span>
+                  <span class="stat-label">Years in the field</span>
+                </div>
+                <div>
+                  <span class="stat">0</span>
+                  <span class="stat-label">Rejected loads</span>
+                </div>
+                <div>
+                  <span class="stat">24/7</span>
+                  <span class="stat-label">Support available</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT INFO -->
+    <section class="main-content section--stats" id="contact-details">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <h2>Contact Details</h2>
+          <p class="lead">Call, visit, or reach out with the form below</p>
+        </div>
+        <div class="contact-cards">
+          <article class="contact-card reveal">
+            <div class="contact-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </div>
+            <h3>Phone</h3>
+            <p><a href={COMPANY.phoneHref} class="contact-link">{COMPANY.phone}</a></p>
+          </article>
+
+          <article class="contact-card reveal">
+            <div class="contact-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <h3>Address</h3>
+            <p>
+              <a href={COMPANY.address.mapUrl} target="_blank" rel="noopener noreferrer" class="contact-link">
+                {COMPANY.address.full}
+              </a>
+            </p>
+          </article>
+
+          <article class="contact-card reveal">
+            <div class="contact-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <h3>Hours</h3>
+            <p>{COMPANY.hours}</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section class="main-content" id="contact-form">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <h2>Send Us a Message</h2>
+          <p class="lead">Fill out the form below and we'll get back to you as soon as possible.</p>
+        </div>
+        <div class="form-container reveal">
+          <iframe 
+            data-tally-src="https://tally.so/embed/wQOLO1?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" 
+            loading="lazy" 
+            width="100%" 
+            height="747" 
+            frameborder="0" 
+            marginheight="0" 
+            marginwidth="0" 
+            title="Contact Form"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="main-content section--stats">
+      <div class="container">
+        <div class="about-contact reveal">
+          <h2 class="text-center">We're Concrete Enthusiasts Committed to Your Success</h2>
+          <p class="lead text-center">Our mixers are designed by concrete producers for concrete producers. We specifically made our mixers for our own concrete projects as there were no solutions that took the best of volumetric and batch mixing without all of their drawbacks, and now we are delivering them worldwide.</p>
+          <p class="standout text-center">We're one of the only mixer manufacturers who <strong>actually use our own mixers</strong> for our own pour projects.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+  (function(){
+    function init(){
+      const root = document.querySelector('.page--contact');
+      if(!root) return;
+      const reveals = root.querySelectorAll('.reveal');
+      const revealIO = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if(entry.isIntersecting){ entry.target.classList.add('on'); revealIO.unobserve(entry.target); }
+        });
+      }, { threshold: 0.12 });
+      reveals.forEach(el => revealIO.observe(el));
+    }
+    document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', init) : init();
+  })();
+  </script>
+</BaseLayout>
+
+<style>
+  .hero__media--panel {
+    display: flex;
+    align-items: center;
+  }
+  .contact-panel {
+    background: var(--cg-white);
+    border-radius: 12px;
+    padding: var(--spacing-xl);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  }
+  .contact-panel h3 { color: var(--cg-primary); margin-bottom: var(--spacing-sm); }
+  .contact-panel .muted { margin: 0 0 var(--spacing-lg); }
+  .contact-panel__stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-md);
+  }
+  .contact-panel__stats .stat {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--cg-primary);
+  }
+  .contact-panel__stats .stat-label {
+    display: block;
+    font-size: 0.8125rem;
+    color: var(--cg-gray);
+  }
+
+  /* Contact Cards */
+  .contact-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-xl);
+  }
+  
+  .contact-card {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    background: var(--cg-white);
+    border-radius: 12px;
+    padding: var(--spacing-lg);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+  }
+  
+  .contact-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--cg-accent), var(--cg-accent-dark));
+    color: var(--cg-white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+  }
+  
+  .contact-card h3 {
+    color: var(--cg-primary);
+    margin: 0;
+  }
+  
+  .contact-card p {
+    margin: 0;
+    color: var(--cg-gray-dark);
+    line-height: 1.6;
+  }
+  
+  .contact-link {
+    color: var(--cg-primary);
+    font-weight: 700;
+    transition: color var(--transition-fast);
+  }
+  
+  .contact-link:hover {
+    color: var(--cg-accent);
+  }
+  
+  /* Form Section */
+  .form-container {
+    background-color: var(--cg-white);
+    padding: var(--spacing-xl);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+    min-height: 600px;
+  }
+  
+  .form-container iframe {
+    border-radius: var(--border-radius-md);
+  }
+  
+  /* About Contact */
+  .about-contact {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  
+  .lead {
+    font-size: 1.125rem;
+    color: var(--cg-gray);
+    margin-bottom: var(--spacing-md);
+  }
+  
+  .standout {
+    font-size: 1.125rem;
+    color: var(--cg-primary);
+    font-style: italic;
+  }
+  
+  @media (max-width: 768px) {
+    .contact-cards {
+      grid-template-columns: 1fr;
+    }
+    .contact-panel__stats { grid-template-columns: 1fr; }
+    .form-container { padding: var(--spacing-lg); }
+  }
+</style>
+
+<script>
+  // Tally form embed script
+  var d = document,
+    w = "https://tally.so/widgets/embed.js",
+    v = function () {
+      if ("undefined" != typeof Tally) {
+        Tally.loadEmbeds();
+      } else {
+        d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach(function (e) {
+          e.src = e.dataset.tallySrc;
+        });
+      }
+    };
+  if ("undefined" != typeof Tally) {
+    v();
+  } else if (d.querySelector('script[src="' + w + '"]') == null) {
+    var s = d.createElement("script");
+    s.src = w;
+    s.onload = v;
+    s.onerror = v;
+    d.body.appendChild(s);
+  }
+</script>

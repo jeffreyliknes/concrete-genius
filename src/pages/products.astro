@@ -1,0 +1,239 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { PRODUCTS } from '../utils/constants';
+---
+
+<BaseLayout 
+  title="Concrete Batching Products | Concrete Genius"
+  description="Explore OMNI Mixing Technology™, Genius Batch PRO, and Cement Silos for mobile, accurate concrete production."
+  image="/images/products/products-hero.png">
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Concrete Genius Product Systems",
+    "brand": {
+      "@type": "Brand",
+      "name": "Concrete Genius"
+    },
+    "description": "OMNI Mixing Technology™, Genius Batch PRO, and Cement Silos for mobile, accurate concrete production.",
+    "image": [
+      "https://concretegenius.com/images/omni/omni-mixer-hero.png",
+      "https://concretegenius.com/images/products/genius-batch-pro.png",
+      "https://concretegenius.com/images/silos/CG50V.png"
+    ],
+    "url": "https://concretegenius.com/products"
+  })} />
+  <main class="page page--products">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero__content grid grid-2">
+          <div class="hero__text reveal">
+            <span class="hero__badge">Products</span>
+            <h1>Built by Producers, For Producers</h1>
+            <p class="hero__lead">From cloud-connected mixers to high-output wet batch plants and rugged cement silos, Concrete Genius delivers smarter, faster, and more reliable production.</p>
+            <div class="hero__cta-row">
+              <a class="cta cta--primary" href="/contact">Request a Consult</a>
+              <a class="cta cta--secondary" href="/concrete-cloudops">Explore CloudOps™</a>
+            </div>
+          </div>
+          <div class="hero__media hero__media--image reveal">
+            <img src="/images/products/products-hero.png" alt="Concrete Genius batching equipment" loading="eager">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="main-content">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <h2>Featured Systems</h2>
+          <p class="lead">Choose the best fit for your operation</p>
+        </div>
+        <div class="products-grid">
+          <a class="product-card reveal" href="/omni-mixing-technology">
+            <div class="product-image">
+              <img src="/images/omni/omni-mixer-hero.png" alt="OMNI Mixing Technology mixer" loading="lazy">
+            </div>
+            <h3>{PRODUCTS.omni.name}</h3>
+            <p class="muted">{PRODUCTS.omni.shortDescription}</p>
+            <div class="product-capacity">{PRODUCTS.omni.capacity}</div>
+            <span class="product-link">View OMNI Mixer →</span>
+          </a>
+
+          <a class="product-card reveal" href="/genius-batch-pro">
+            <div class="product-image">
+              <img src="/images/products/genius-batch-pro.png" alt="Genius Batch PRO mobile batch plant" loading="lazy">
+            </div>
+            <h3>{PRODUCTS.batchPro.name}</h3>
+            <p class="muted">{PRODUCTS.batchPro.shortDescription}</p>
+            <div class="product-capacity">{PRODUCTS.batchPro.capacity}</div>
+            <span class="product-link">View Genius Batch PRO →</span>
+          </a>
+
+          <a class="product-card reveal" href="/cement-silos">
+            <div class="product-image">
+              <img src="/images/silos/CG50V.png" alt="Cement silo model CG50V" loading="lazy">
+            </div>
+            <h3>{PRODUCTS.silos.name}</h3>
+            <p class="muted">{PRODUCTS.silos.shortDescription}</p>
+            <div class="product-capacity">{PRODUCTS.silos.models}</div>
+            <span class="product-link">View Silo Models →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLOUDOPS -->
+    <section class="main-content section--dark">
+      <div class="container">
+        <div class="cloudops-feature reveal">
+          <div class="cloudops-content">
+            <h2>Powered by Concrete CloudOps™</h2>
+            <p class="lead">Real-time monitoring and control platform for your Concrete Genius mixers. GPS tracking, remote monitoring, historical performance data, mix design management, and paperless tickets—all in one place.</p>
+            <div class="cloudops-buttons">
+              <a class="cta cta--primary" href="/concrete-cloudops">Learn About CloudOps™</a>
+              <a class="cta cta--secondary" href={PRODUCTS.cloudOps.loginUrl}>Customer Login</a>
+            </div>
+          </div>
+          <div class="cloudops-icon" aria-hidden="true">
+            <svg width="128" height="128" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="main-content">
+      <div class="container">
+        <div class="about-section reveal">
+          <h2 class="text-center">Building Better Concrete™</h2>
+          <p class="lead text-center">Concrete Genius is an industry innovator based in Alberta, Canada—developing advanced, cloud-connected batching systems and sustainable technologies that redefine on-site concrete production.</p>
+          <div class="center-button">
+            <a class="cta cta--primary" href="/about">Learn More About Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-panel reveal text-center">
+          <span class="hero__badge">Ready to Transform Your Production?</span>
+          <h2>See the Right Fit for Your Operation</h2>
+          <p class="cta-panel__lead">Request a consultation to discuss your specific needs and see how our technology can help.</p>
+          <a class="cta cta--primary" href="/contact">Request Pricing</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+  (function(){
+    function init(){
+      const root = document.querySelector('.page--products');
+      if(!root) return;
+      const reveals = root.querySelectorAll('.reveal');
+      const revealIO = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if(entry.isIntersecting){ entry.target.classList.add('on'); revealIO.unobserve(entry.target); }
+        });
+      }, { threshold: 0.12 });
+      reveals.forEach(el => revealIO.observe(el));
+    }
+    document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', init) : init();
+  })();
+  </script>
+</BaseLayout>
+
+<style>
+  .hero__media--image img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+    object-fit: cover;
+  }
+  .section-header .lead { margin: 0 auto; }
+
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-xl);
+  }
+  .product-card {
+    background: var(--cg-white);
+    border-radius: 12px;
+    padding: var(--spacing-lg);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    color: inherit;
+    text-decoration: none;
+  }
+  .product-image {
+    border-radius: 12px;
+    overflow: hidden;
+    background: var(--cg-light);
+    margin-bottom: var(--spacing-xs);
+  }
+  .product-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+  }
+  .product-card h3 { color: var(--cg-primary); margin: 0; }
+  .product-card .muted { margin: 0; }
+  .product-capacity {
+    font-size: 0.8125rem;
+    font-weight: 700;
+    color: var(--cg-accent-dark);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .product-link { color: var(--cg-primary); font-weight: 700; }
+
+  .cloudops-feature {
+    display: grid;
+    grid-template-columns: 1fr 200px;
+    gap: var(--spacing-xl);
+    align-items: center;
+    padding: var(--spacing-xl);
+    background-color: rgba(255,255,255,0.95);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+  }
+  .section--dark .cloudops-content h2 { color: var(--cg-primary); }
+  .section--dark .cloudops-content .lead {
+    margin-bottom: var(--spacing-lg);
+    color: var(--cg-gray-dark);
+  }
+  .section--dark .cloudops-content p { color: var(--cg-gray-dark); }
+  .cloudops-buttons { display: flex; gap: var(--spacing-md); flex-wrap: wrap; }
+  .cloudops-icon { color: var(--cg-primary); opacity: 0.15; }
+
+  .about-section { max-width: 900px; margin: 0 auto; }
+  .about-section p { margin-bottom: var(--spacing-md); }
+  .center-button { display: flex; justify-content: center; margin-top: var(--spacing-lg); }
+  .lead { font-size: 1.125rem; color: var(--cg-gray); line-height: 1.6; }
+
+  .cta-panel__lead {
+    color: var(--cg-gray-dark);
+    margin-bottom: var(--spacing-lg);
+    font-size: 1rem;
+  }
+
+  @media (max-width: 768px) {
+    .products-grid { grid-template-columns: 1fr; }
+    .cloudops-feature { grid-template-columns: 1fr; }
+    .cloudops-icon { display: none; }
+    .cloudops-buttons { flex-direction: column; align-items: stretch; }
+  }
+</style>

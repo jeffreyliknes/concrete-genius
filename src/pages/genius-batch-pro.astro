@@ -1,0 +1,368 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { PRODUCTS } from '../utils/constants';
+---
+
+<BaseLayout 
+  title="Genius Batch PRO | Mobile Batch Plant | Concrete Genius"
+  description="High-capacity mobile batch plant for continuous on-site concrete. 100+ m³/hr, ±1% cement accuracy, 2 hr setup."
+  image="/images/products/genius-batch-pro.png">
+  <main class="page page--product page--batch-pro">
+    
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero__content grid grid-2">
+          <div class="hero__text reveal">
+            <span class="hero__badge">Mobile On-Site Batching</span>
+            <h1>Genius Batch PRO</h1>
+            <p class="hero__lead">
+              A high-capacity, mobile wet batch plant for continuous, on-site concrete production. Designed to eliminate plant delays, reduce waste, and deliver consistent strength—powered by OMNI Mixing Technology™.
+            </p>
+            <div class="hero__cta-row">
+              <a class="cta cta--primary" href="/contact">Request Pricing</a>
+              <a class="cta cta--secondary" href={PRODUCTS.batchPro.pdfUrl} target="_blank" rel="noopener">See Brochure</a>
+            </div>
+          </div>
+          <figure class="hero__media reveal">
+            <div class="video-16x9">
+              <iframe
+                src="https://www.youtube.com/embed/HztNNe09YB4?rel=0&modestbranding=1"
+                title="Genius Batch PRO Overview Video"
+                loading="lazy"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+              </iframe>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- PERFORMANCE STATS -->
+    <section class="main-content section--stats" id="performance">
+      <div class="container">
+        <div class="reveal">
+          <h2 class="text-center">Performance at a Glance</h2>
+          <div class="performance-grid grid grid-4">
+            <article class="panel stat">
+              <div class="stat__number num" data-count="100">0</div>
+              <div class="stat__label muted">+ m³/hr capacity</div>
+            </article>
+            <article class="panel stat">
+              <div class="stat__number">±1%</div>
+              <div class="stat__label muted">cement accuracy</div>
+            </article>
+            <article class="panel stat">
+              <div class="stat__number num" data-count="2">0</div>
+              <div class="stat__label muted">hr setup time</div>
+            </article>
+            <article class="panel stat">
+              <div class="stat__number num" data-count="0">0</div>
+              <div class="stat__label muted">plant delays</div>
+            </article>
+          </div>
+          <p class="text-center muted" style="font-size: 0.875rem; margin-top: var(--spacing-md);">
+            Measured under field conditions—varies by mix design.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS (dark) -->
+    <section class="main-content section--dark" id="how-it-works">
+      <div class="container">
+        <div class="grid grid-2 align-center">
+          <article class="stack reveal">
+            <h2>How It Works</h2>
+            <p class="lead">
+              From off-load to first mix in about 2 hours. Then batch continuously with OMNI Mixing Technology™—measure, compare, adjust every liter in real time.
+            </p>
+            <div class="timeline">
+              <div class="step">
+                <div class="dot"></div>
+                <div>
+                  <h3>1) Setup fast</h3>
+                  <p>Arrives pre-wired and calibrated—ready in about 2 hours from off-load to first mix.</p>
+                </div>
+              </div>
+              <div class="step">
+                <div class="dot"></div>
+                <div>
+                  <h3>2) Batch continuously</h3>
+                  <p>OMNI Mixing Technology™ measures and adjusts every liter in real time for spec-tight consistency.</p>
+                </div>
+              </div>
+              <div class="step">
+                <div class="dot"></div>
+                <div>
+                  <h3>3) Pour non-stop</h3>
+                  <p>Keep trucks and crews moving without plant bottlenecks or re-queues.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+          <figure class="reveal">
+            <div class="video-16x9">
+              <iframe
+                src="https://www.youtube.com/embed/TeIqaKR2lF8?rel=0&modestbranding=1"
+                title="Genius Batch PRO — Continuous Pour Process"
+                loading="lazy"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+              </iframe>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- KEY FEATURES -->
+    <section class="main-content section--stats">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <h2>Key Features</h2>
+          <p class="lead">Built for speed, accuracy, and field reliability</p>
+        </div>
+        <div class="features-grid grid grid-2">
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                <line x1="12" y1="18" x2="12.01" y2="18"></line>
+              </svg>
+            </div>
+            <h3>Fully portable</h3>
+            <p class="muted">Set up on site with minimal prep—no fixed infrastructure required.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+            </div>
+            <h3>Feedback-controlled dosing</h3>
+            <p class="muted">Integrated OMNI Mixing Technology™ provides real-time mass-flow correction each second.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="12" y1="1" x2="12" y2="23"></line>
+                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+              </svg>
+            </div>
+            <h3>Lower logistics cost</h3>
+            <p class="muted">Reduce truck mileage and fuel use with on-site continuous production.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2v20M2 12h20"></path>
+              </svg>
+            </div>
+            <h3>High-capacity admixture system</h3>
+            <p class="muted">Supports up to 6 admixtures with individual metering and live data logging.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FIELD-PROVEN RESULTS (dark) -->
+    <section class="main-content section--dark field-results-section">
+      <div class="container">
+        <div class="section-header section-header-spaced text-center reveal">
+          <h2>Field-Proven Results</h2>
+          <p class="lead">Real projects, real numbers</p>
+        </div>
+        <div class="grid grid-2 field-results-grid">
+          <figure class="reveal field-results-figure">
+            <img 
+              src="https://concretegenius.com/wp-content/uploads/2025/10/476228675_608475328602229_6176705827101849450_n.jpg" 
+              alt="Crew at work during Genius Batch PRO field operation"
+              class="field-results-img"
+              loading="lazy">
+          </figure>
+          <div class="reveal field-results-cards">
+            <div class="results-grid grid grid-2">
+              <div class="panel field-results-panel">
+                <div class="stat__number">✓</div>
+                <h3>Zero rejected loads (11 yrs)</h3>
+                <p>Validated across Concrete Genius projects.</p>
+              </div>
+              <div class="panel field-results-panel">
+                <div class="stat__number">600</div>
+                <h3>m³ continuous pour</h3>
+                <p>Completed with no plant downtime.</p>
+              </div>
+              <div class="panel field-results-panel">
+                <div class="stat__number">20%</div>
+                <h3>less waste</h3>
+                <p>Real-time control reduces rejected loads.</p>
+              </div>
+              <div class="panel field-results-panel">
+                <a href="/concrete-cloudops" class="stat__number field-results-link">CloudOps™</a>
+                <h3>GPS, monitoring, paperless</h3>
+                <p>Tracking, remote monitoring, and digital tickets.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-panel reveal text-center">
+          <span class="hero__badge">Ready to talk</span>
+          <h2>Get pricing or ask about availability</h2>
+          <p class="muted">Tell us about your next pour—we'll share specs and a fast cost estimate.</p>
+          <div class="cta-row" style="justify-content: center;">
+            <a class="cta cta--primary" href="/contact">Request Pricing</a>
+            <a class="cta cta--secondary" href={PRODUCTS.batchPro.pdfUrl} target="_blank" rel="noopener">Download Brochure</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <a class="float-cta" href="/contact" aria-label="Request Pricing">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M5 12h14M13 5l7 7-7 7" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+    <span>Request Pricing</span>
+  </a>
+
+  <script>
+  (function(){
+    function init(){
+      const root = document.querySelector('.page--batch-pro');
+      if(!root) return;
+      const counters = root.querySelectorAll('.num[data-count]');
+      const reveals = root.querySelectorAll('.reveal');
+      const revealIO = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if(entry.isIntersecting){ entry.target.classList.add('on'); revealIO.unobserve(entry.target); }
+        });
+      }, { threshold: 0.12 });
+      reveals.forEach(el => revealIO.observe(el));
+      const counterIO = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if(entry.isIntersecting){
+            const el = entry.target;
+            const target = +el.dataset.count;
+            let current = 0;
+            const step = Math.max(1, Math.ceil(target / 60));
+            const update = () => {
+              current += step;
+              if(current > target) current = target;
+              el.textContent = current;
+              if(current < target) requestAnimationFrame(update);
+            };
+            update();
+            counterIO.unobserve(el);
+          }
+        });
+      }, { threshold: 0.4 });
+      counters.forEach(el => counterIO.observe(el));
+    }
+    document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', init) : init();
+  })();
+  </script>
+</BaseLayout>
+
+<style>
+  .performance-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-xl);
+  }
+  .timeline { display: flex; flex-direction: column; gap: var(--spacing-lg); }
+  .step { display: flex; gap: var(--spacing-md); align-items: flex-start; }
+  .step .dot {
+    width: 12px; height: 12px; border-radius: 50%;
+    background-color: var(--cg-accent); margin-top: 0.5rem; flex-shrink: 0;
+  }
+  .step h3 { margin-bottom: var(--spacing-xs); }
+  .step p { margin: 0; }
+  .section--dark .step p { color: rgba(255,255,255,0.85); }
+  .section--dark .step h3 { color: var(--cg-white); }
+  .feature-icon {
+    width: 64px; height: 64px; display: flex; align-items: center; justify-content: center;
+    background: linear-gradient(135deg, var(--cg-accent), var(--cg-accent-dark));
+    border-radius: 12px; margin-bottom: var(--spacing-md); color: var(--cg-white);
+  }
+  .section-header h2 { margin-bottom: var(--spacing-sm); }
+  .section-header .lead { margin: 0 auto; }
+  .results-grid .panel h3 { font-size: 1.125rem; margin-bottom: var(--spacing-xs); }
+
+  /* Field-Proven Results: spacing, card text contrast, image left + fit */
+  .field-results-section .section-header-spaced {
+    margin-bottom: var(--spacing-2xl);
+  }
+  .field-results-panel {
+    background: rgba(255, 255, 255, 0.98) !important;
+    padding: var(--spacing-lg);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  }
+  .field-results-panel h3 {
+    color: var(--cg-primary);
+    margin-bottom: var(--spacing-xs);
+  }
+  .field-results-panel p {
+    color: var(--cg-gray);
+    margin: 0;
+    font-size: 0.9375rem;
+  }
+  .field-results-panel .stat__number {
+    color: var(--cg-accent);
+    margin-bottom: var(--spacing-xs);
+  }
+  .field-results-link {
+    color: var(--cg-primary) !important;
+    text-decoration: none;
+    font-weight: 700;
+    display: inline-block;
+    margin-bottom: var(--spacing-xs);
+  }
+  .field-results-link:hover {
+    text-decoration: underline;
+  }
+  .field-results-figure {
+    margin: 0;
+    align-self: stretch;
+    min-height: 320px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  }
+  .field-results-img {
+    width: 100%;
+    height: 100%;
+    min-height: 320px;
+    object-fit: cover;
+    object-position: left center;
+    display: block;
+    border-radius: 12px;
+  }
+  @media (max-width: 992px) {
+    .field-results-grid {
+      grid-template-columns: 1fr;
+    }
+    .field-results-grid .field-results-figure {
+      order: -1;
+      min-height: 280px;
+    }
+    .field-results-img {
+      min-height: 280px;
+    }
+  }
+  @media (max-width: 992px) { .performance-grid { grid-template-columns: repeat(2, 1fr); } .results-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 768px) { .performance-grid { grid-template-columns: 1fr; } }
+</style>

@@ -1,8 +1,264 @@
 ---
-import Test from '../components/Test.astro';
-import Layout from '../layouts/Layout.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
-<Layout>
-	<Test />
-</Layout>
+<BaseLayout 
+  title="About Concrete Genius | Built by Producers"
+  description="Built by concrete producers. Learn how we design and use our own equipment to deliver reliable, accurate batching."
+  image="/images/about/team.png">
+  <main class="page page--about">
+    
+    <!-- HERO with team image -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero__content grid grid-2">
+          <div class="hero__text reveal">
+            <span class="hero__badge">About Us</span>
+            <h1>We're Changing The Concrete Production Industry. Forever.</h1>
+            <p class="hero__lead">
+              We're concrete producers who built the equipment we needed—reliable measurement, accurate control, and versatility to meet the changing demands of the industry. Now we're bringing it to you.
+            </p>
+            <div class="hero__cta-row">
+              <a class="cta cta--primary" href="/contact">Talk to Us</a>
+              <a class="cta cta--secondary" href="#our-story">Our Story</a>
+            </div>
+          </div>
+          <figure class="hero__media hero__media--about reveal">
+            <img 
+              src="/images/about/team.png" 
+              alt="Concrete Genius team with mobile batching equipment"
+              loading="eager">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Built by producers / problems -->
+    <section class="main-content section--stats" id="our-story">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <h2>Built by Producers, For Producers</h2>
+          <p class="lead">We know what you're up against. We've lived it.</p>
+        </div>
+        <div class="problems-grid">
+          <article class="problem-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/>
+                <line x1="3.27" y1="6.96" x2="12" y2="12"/><line x1="12" y1="12" x2="20.73" y2="6.96"/>
+                <line x1="12" y1="12" x2="12" y2="21"/>
+                <line x1="8" y1="14" x2="16" y2="10"/><line x1="16" y1="14" x2="8" y2="10"/>
+              </svg>
+            </div>
+            <h3>Rejection of loads</h3>
+            <p class="problem-card__text">Costly rejected batches that waste time, materials, and money.</p>
+          </article>
+          <article class="problem-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M2 12 Q6 8 10 12 Q14 16 18 12 L22 12"/>
+                <path d="M2 8 Q6 12 10 8 Q14 4 18 8 L22 8"/>
+              </svg>
+            </div>
+            <h3>Inconsistent slump</h3>
+            <p class="problem-card__text">Unpredictable concrete quality that frustrates crews and clients.</p>
+          </article>
+          <article class="problem-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="3 6 5 6 21 6"/>
+                <path d="M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a2 2 0 012-2h4a2 2 0 012 2v2"/>
+                <line x1="10" y1="11" x2="10" y2="17"/><line x1="14" y1="11" x2="14" y2="17"/>
+              </svg>
+            </div>
+            <h3>Wasted resources</h3>
+            <p class="problem-card__text">Excess cement, water, and fuel driving up operational costs.</p>
+          </article>
+          <article class="problem-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/>
+                <circle cx="12" cy="7" r="4"/>
+                <path d="M12 11v4M10 13h4"/>
+              </svg>
+            </div>
+            <h3>Operator burden</h3>
+            <p class="problem-card__text">Too much reliance on operators to manually maintain mix quality.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Founders -->
+    <section class="main-content">
+      <div class="container">
+        <div class="founders-block reveal">
+          <div class="section-header text-center">
+            <h2>Meet the Founders</h2>
+            <p class="lead">John & Steve — Concrete producers turned equipment manufacturers</p>
+          </div>
+          <div class="founders-card">
+            <p class="founders-bio">We didn't just design these mixers—we built them for our own operations first. We specifically made our mixers for our own concrete projects when no solution took the best of volumetric and batch mixing without all their drawbacks. Now we're delivering them worldwide.</p>
+            <p class="founders-standout">We're one of the only mixer manufacturers who <strong>actually use our own mixers</strong> for our own pour projects.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why we're different (dark) -->
+    <section class="main-content section--dark">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <h2>Why We're Different</h2>
+          <p class="lead">Built for the long haul</p>
+        </div>
+        <div class="different-grid grid grid-2">
+          <article class="different-card reveal">
+            <h3>We Use What We Build</h3>
+            <p class="different-card__text">Our equipment isn't designed in a lab—it's proven in the field on our own projects. Every feature solves a real problem we've faced.</p>
+          </article>
+          <article class="different-card reveal">
+            <h3>Built to Last Decades, Not Years</h3>
+            <p class="different-card__text">We designed our mixers for a 30-year lifespan because we expect you'll be in business for the next 20–30 years. You shouldn't have to replace it.</p>
+          </article>
+          <article class="different-card reveal">
+            <h3>Fully Modular & Upgradable</h3>
+            <p class="different-card__text">When parts wear out or technology advances, just replace or upgrade components. No need to buy a whole new mixer.</p>
+          </article>
+          <article class="different-card reveal">
+            <h3>We're Your Partners</h3>
+            <p class="different-card__text">We're concrete experts, and we'll be here with you every step of the way. We're in this for the long haul.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-panel reveal text-center">
+          <span class="hero__badge">Get in touch</span>
+          <h2>Talk to Us</h2>
+          <p class="cta-panel__lead">Got a concrete question? You'll be in direct contact with our founders John and Steve.</p>
+          <a class="cta cta--primary" href="/contact">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <a class="float-cta" href="/contact" aria-label="Contact us">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M5 12h14M13 5l7 7-7 7" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+    <span>Contact Us</span>
+  </a>
+
+  <script>
+  (function(){
+    function init(){
+      const root = document.querySelector('.page--about');
+      if(!root) return;
+      const reveals = root.querySelectorAll('.reveal');
+      const revealIO = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if(entry.isIntersecting){ entry.target.classList.add('on'); revealIO.unobserve(entry.target); }
+        });
+      }, { threshold: 0.12 });
+      reveals.forEach(el => revealIO.observe(el));
+    }
+    document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', init) : init();
+  })();
+  </script>
+</BaseLayout>
+
+<style>
+  .hero__media--about img {
+    max-height: 480px;
+    width: auto;
+    object-fit: contain;
+    object-position: center;
+  }
+  .section-header h2 { margin-bottom: var(--spacing-sm); }
+  .section-header .lead { margin: 0 auto; }
+  .problems-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-xl);
+  }
+  .problem-card {
+    text-align: center;
+    padding: var(--spacing-xl);
+    background: var(--cg-white);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    border-top: 4px solid var(--cg-accent);
+  }
+  .feature-icon {
+    width: 64px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--cg-accent), var(--cg-accent-dark));
+    border-radius: 12px;
+    margin-bottom: var(--spacing-md);
+    color: var(--cg-white);
+  }
+  .problem-card h3 {
+    color: var(--cg-primary);
+    margin-bottom: var(--spacing-sm);
+    font-size: 1.125rem;
+  }
+  .problem-card__text {
+    margin: 0;
+    color: var(--cg-gray-dark);
+    font-size: 0.9375rem;
+    line-height: 1.5;
+  }
+  .founders-block { max-width: 720px; margin: 0 auto; padding: var(--spacing-2xl) 0; }
+  .founders-card {
+    background: var(--cg-light);
+    padding: var(--spacing-xl);
+    border-radius: 12px;
+    margin-top: var(--spacing-lg);
+    border-left: 4px solid var(--cg-primary);
+  }
+  .founders-bio {
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    color: var(--cg-gray-dark);
+    margin-bottom: var(--spacing-md);
+  }
+  .founders-standout {
+    font-size: 1rem;
+    color: var(--cg-primary);
+    font-style: italic;
+    margin: 0;
+  }
+  .different-grid { gap: var(--spacing-lg); margin-top: var(--spacing-xl); }
+  .different-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: var(--spacing-xl);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    border-left: 4px solid var(--cg-accent);
+  }
+  .different-card h3 { color: var(--cg-primary); margin-bottom: var(--spacing-sm); }
+  .different-card__text {
+    margin: 0;
+    color: var(--cg-gray-dark);
+    font-size: 0.9375rem;
+    line-height: 1.6;
+  }
+  .cta-panel__lead {
+    color: var(--cg-gray-dark);
+    margin-bottom: var(--spacing-lg);
+    font-size: 1rem;
+  }
+  @media (max-width: 768px) {
+    .problems-grid { grid-template-columns: 1fr; }
+    .different-grid { grid-template-columns: 1fr; }
+  }
+</style>
