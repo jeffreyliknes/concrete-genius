@@ -12,7 +12,7 @@
 | `/concrete-cloudops` | https://concretegenius.com/concrete-cloudops/ | ✓ Planned | CloudOps platform (expanded) |
 | `/about` | https://concretegenius.com/about/ | ✓ Planned | About page with founders |
 | `/contact` | https://concretegenius.com/contact-us | ✓ Planned | Contact with Tally form |
-| `/privacy-policy` | https://concretegenius.com/privacy-policy-concrete-genius-mfg/ | ✓ Planned | Privacy policy (legal copy) |
+| `/privacy-policy-concrete-genius-mfg` | https://concretegenius.com/privacy-policy-concrete-genius-mfg/ | ✓ Planned | Privacy policy (legal copy) |
 | `/cookie-policy` | https://concretegenius.com/Cookie-Policy | ✓ Planned | Cookie policy (legal copy) |
 
 ## Page Sections & Content Strategy
@@ -315,7 +315,7 @@
 
 ---
 
-### Privacy Policy (`/privacy-policy`)
+### Privacy Policy (`/privacy-policy-concrete-genius-mfg`)
 
 **Source:** https://concretegenius.com/privacy-policy-concrete-genius-mfg/
 
