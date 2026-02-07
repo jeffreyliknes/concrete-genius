@@ -29,7 +29,7 @@ import { COMPANY } from '../utils/constants';
   <div class="container">
     <nav class="nav" aria-label="Main navigation">
       <a href="/" class="logo-link" aria-label="Concrete Genius Home">
-        <img src="/images/logo.png" alt="Concrete Genius" class="logo" width="200" height="79" />
+        <img src="/images/logo.png" alt="Concrete Genius" class="logo" width="240" height="95" />
       </a>
       
       <button 
@@ -180,7 +180,11 @@ import { COMPANY } from '../utils/constants';
           
           <li><a href="/testimonials" class="nav-link">Testimonials</a></li>
           <li><a href="/contact" class="nav-link">Contact Us</a></li>
-          <li><a href="/concrete-cloudops" class="nav-link">Concrete CloudOps™</a></li>
+          <li>
+            <a href="/concrete-cloudops" class="nav-link nav-link--logo" aria-label="Concrete CloudOps">
+              <img class="nav-logo-cco" src="/images/cco-wide.png" alt="Concrete CloudOps" loading="lazy" />
+            </a>
+          </li>
         </ul>
 
         <!-- Mobile / Tablet Menu -->
@@ -207,7 +211,11 @@ import { COMPANY } from '../utils/constants';
             <ul class="nav-section-list">
               <li><a href="/testimonials">Testimonials</a></li>
               <li><a href="/contact">Contact Us</a></li>
-              <li><a href="/concrete-cloudops" class="nav-highlight">Concrete CloudOps™</a></li>
+              <li>
+                <a href="/concrete-cloudops" class="nav-highlight nav-link--logo" aria-label="Concrete CloudOps">
+                  <img class="nav-logo-cco" src="/images/cco-wide.png" alt="Concrete CloudOps" loading="lazy" />
+                </a>
+              </li>
             </ul>
           </div>
         </div>
@@ -293,7 +301,7 @@ import { COMPANY } from '../utils/constants';
   }
   
   .logo {
-    height: 70px;
+    height: 84px;
     width: auto;
   }
   
@@ -365,6 +373,20 @@ import { COMPANY } from '../utils/constants';
     padding: var(--spacing-sm) var(--spacing-md);
     transition: color var(--transition-fast);
     position: relative;
+  }
+
+  .nav-link--logo {
+    padding: var(--spacing-xs) var(--spacing-sm);
+  }
+
+  .nav-link--logo::after {
+    display: none;
+  }
+
+  .nav-logo-cco {
+    width: 170px;
+    height: auto;
+    display: block;
   }
 
   .nav-link::after {

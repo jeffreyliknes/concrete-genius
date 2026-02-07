@@ -1,0 +1,207 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout 
+  title="Case Study | Concrete Genius"
+  description="Continuous on-site production with the OMNI Mixer. See how mobile batching eliminated plant delays and reduced waste."
+  image="/images/products/CG-truck.jpg">
+  <main class="page page--case-study">
+    <!-- CASE STUDY VIDEO -->
+    <section class="main-content section--video">
+      <div class="container">
+        <div class="case-video reveal">
+          <div class="video-16x9">
+            <iframe
+              src="https://www.youtube.com/embed/i-y9j2NHVog?rel=0&modestbranding=1"
+              title="Concrete Genius Mobile On-Site Batching Case Study"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HERO -->
+    <section class="hero hero--case">
+      <div class="container">
+        <div class="hero__content grid grid-2 align-center">
+          <div class="hero__text reveal">
+            <span class="hero__badge">Case Study</span>
+            <h1>Continuous On-Site Production with the OMNI Mixer</h1>
+            <p class="hero__lead">
+              Discover how a Concrete Genius mobile batching unit delivered consistent concrete directly on site - eliminating plant delays, reducing waste, and speeding up schedules.
+            </p>
+            <div class="hero__stats">
+              <div class="stat-pill">
+                <strong>600 m³</strong>
+                <span>pour</span>
+              </div>
+              <div class="stat-pill">
+                <strong>2 hour</strong>
+                <span>setup</span>
+              </div>
+              <div class="stat-pill">
+                <strong>20 %</strong>
+                <span>less waste</span>
+              </div>
+            </div>
+            <div class="hero__cta-row">
+              <a class="cta cta--primary" href="/contact">Request Pricing</a>
+              <a class="cta cta--secondary" href="/omni-mixing-technology">View Product</a>
+            </div>
+          </div>
+          <div class="hero__media hero__media--image reveal">
+            <img
+              src="/images/products/CG-truck.jpg"
+              alt="Concrete Genius mobile batching unit"
+              loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASE STUDY SUMMARY -->
+    <section class="main-content">
+      <div class="container">
+        <div class="section-header reveal text-center">
+          <h2>Concrete Genius Mobile On-Site Batching Case Study</h2>
+          <p class="lead">Measured results from continuous on-site production</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEASURED RESULTS -->
+    <section class="main-content section--stats">
+      <div class="container">
+        <div class="reveal">
+          <h2 class="text-center">Measured Results</h2>
+          <div class="performance-grid grid grid-4">
+            <article class="panel stat">
+              <div class="stat__number num" data-count="600">600</div>
+              <div class="stat__label muted">m³ continuous pour</div>
+            </article>
+            <article class="panel stat">
+              <div class="stat__number">2</div>
+              <div class="stat__label muted">h setup time</div>
+            </article>
+            <article class="panel stat">
+              <div class="stat__number">±1%</div>
+              <div class="stat__label muted">metering accuracy</div>
+            </article>
+            <article class="panel stat">
+              <div class="stat__number">20%</div>
+              <div class="stat__label muted">less material waste</div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLIENT FEEDBACK -->
+    <section class="main-content">
+      <div class="container">
+        <div class="panel quote-panel reveal">
+          <h2>Client Feedback</h2>
+          <blockquote>
+            “Switching to on-site batching with Concrete Genius kept our crew moving. No waiting on trucks, no inconsistency in mixes. We finished two days ahead of schedule.”
+          </blockquote>
+          <p class="muted">Project Superintendent — GC Partner</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT TAKEAWAYS -->
+    <section class="main-content section--light">
+      <div class="container">
+        <div class="grid grid-2 align-center">
+          <div class="reveal">
+            <h2>Project Takeaways</h2>
+            <ul class="feature-list muted">
+              <li>Reduced transport delays and fuel use with on-site production.</li>
+              <li>Achieved consistent mix accuracy using mass-flow control technology.</li>
+              <li>Cut waste and improved QC with digital batch records.</li>
+              <li>Faster setup and smaller crew requirements.</li>
+            </ul>
+          </div>
+          <div class="reveal">
+            <div class="cta-panel text-center">
+              <span class="hero__badge">Ready to See It On Your Specs?</span>
+              <h3>Get Pricing or Ask About Availability</h3>
+              <p class="muted">Talk to our team about production targets, mix requirements, and timeline.</p>
+              <a class="cta cta--primary" href="/contact">Request Pricing</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+  (function(){
+    function init(){
+      const root = document.querySelector('.page--case-study');
+      if(!root) return;
+      const reveals = root.querySelectorAll('.reveal');
+      const revealIO = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if(entry.isIntersecting){ entry.target.classList.add('on'); revealIO.unobserve(entry.target); }
+        });
+      }, { threshold: 0.12 });
+      reveals.forEach(el => revealIO.observe(el));
+    }
+    document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', init) : init();
+  })();
+  </script>
+</BaseLayout>
+
+<style>
+  .hero--case .hero__stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-sm);
+    margin: var(--spacing-md) 0;
+  }
+
+  .hero--case .stat-pill {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0.5rem 0.75rem;
+    border-radius: 999px;
+    background: rgba(0, 0, 0, 0.05);
+    font-size: 0.875rem;
+  }
+
+  .hero--case .stat-pill strong {
+    font-size: 1rem;
+  }
+
+  .section--video {
+    padding-top: var(--spacing-xl);
+    padding-bottom: var(--spacing-xl);
+  }
+
+  .case-video {
+    max-width: 980px;
+    margin: 0 auto;
+  }
+
+  .hero__media--image img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+  }
+
+  .quote-panel blockquote {
+    margin: var(--spacing-md) 0 var(--spacing-sm);
+    font-size: 1.125rem;
+    font-style: italic;
+  }
+
+  .section--light {
+    background: var(--color-gray-50);
+  }
+</style>

@@ -39,6 +39,7 @@ import { PRODUCTS } from '../utils/constants';
     <section class="main-content">
       <div class="container">
         <div class="section-header text-center reveal">
+          <img class="cloudops-logo" src="/images/cco-wide.png" alt="Concrete CloudOps" loading="lazy" />
           <h2>One Platform for Every Mix</h2>
           <p class="lead">Track location, monitor specifications, review historical performance, and manage mix designs—all from one powerful platform.</p>
         </div>
@@ -256,6 +257,12 @@ import { PRODUCTS } from '../utils/constants';
     border-radius: 12px;
     overflow: hidden;
     box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+  }
+  .cloudops-logo {
+    width: min(320px, 80%);
+    height: auto;
+    margin: 0 auto var(--spacing-md);
+    display: block;
   }
   .section-header .lead { margin: 0 auto; }
   .overview-grid {
