@@ -135,7 +135,7 @@ const currentYear = new Date().getFullYear();
   }
   
   .footer-logo img {
-    height: 50px;
+    height: 90px;
     width: auto;
     /* Make logo white on dark background */
     filter: brightness(0) saturate(100%) invert(100%);
@@ -302,6 +302,12 @@ const currentYear = new Date().getFullYear();
     
     .footer-brand {
       grid-column: 1 / -1;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .footer-logo img {
+      height: 70px;
     }
   }
   
