@@ -9,7 +9,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "prepare": "husky"
+    "prepare": "husky",
+    "convert-images": "node scripts/convert-images.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.0",
