@@ -86,7 +86,7 @@ const benefits = [
     </section>
 
     <!-- SECTION 2: THE EVOLUTION -->
-    <section class="main-content section--evolution">
+    <section class="main-content section--evolution section--alt-dark">
       <div class="container">
         <div class="section-header text-center">
           <span class="hero__badge">The Evolution</span>
@@ -144,7 +144,7 @@ const benefits = [
     </section>
 
     <!-- SECTION 4: CLOUDOPS DEEP DIVE -->
-    <section class="main-content section--cloudops">
+    <section class="main-content section--cloudops section--alt-dark">
       <div class="container">
         <div class="section-header text-center">
           <span class="hero__badge">The Intelligence Layer</span>
@@ -202,7 +202,7 @@ const benefits = [
     </section>
 
     <!-- SECTION 6: WHY UPGRADE -->
-    <section class="main-content section--benefits">
+    <section class="main-content section--benefits section--alt-dark">
       <div class="container">
         <div class="section-header text-center">
           <span class="hero__badge">Why Producers Switch</span>
@@ -238,7 +238,7 @@ const benefits = [
     </section>
 
     <!-- SECTION 8: LEAD FORM -->
-    <section class="main-content section--lead-form" id="lead-form">
+    <section class="main-content section--lead-form section--alt-dark" id="lead-form">
       <div class="container">
         <div class="section-header text-center">
           <span class="hero__badge">Next Step</span>
@@ -256,17 +256,6 @@ const benefits = [
             marginwidth="0"
             title="Concrete Genius Comparison Form"
           ></iframe>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 9: BOTTOM CTA -->
-    <section class="cta-section compare-cta">
-      <div class="container">
-        <div class="cta-panel text-center">
-          <h2>Ready to Produce High-Definition Concrete?</h2>
-          <p class="muted">If you are replacing or expanding beyond volumetric, start with a direct comparison built around your jobs and production goals.</p>
-          <a class="cta cta--primary" href="#lead-form">Start Your Comparison</a>
         </div>
       </div>
     </section>
@@ -299,6 +288,37 @@ const benefits = [
 </script>
 
 <style>
+  .section--alt-dark {
+    background: linear-gradient(135deg, #2f430f, #1f2f08);
+  }
+
+  .section--alt-dark h2,
+  .section--alt-dark h3,
+  .section--alt-dark h4,
+  .section--alt-dark .hero__badge,
+  .section--alt-dark .lead,
+  .section--alt-dark .muted {
+    color: var(--cg-white);
+  }
+
+  .section--alt-dark .hero__badge {
+    color: #a9d957;
+  }
+
+  .section--alt-dark .evolution-card--traditional,
+  .section--alt-dark .cloudops-stat,
+  .section--alt-dark .timeline-item,
+  .section--alt-dark .benefit-card {
+    background-color: rgba(255, 255, 255, 0.96);
+  }
+
+  .section--alt-dark .evolution-card--traditional .muted,
+  .section--alt-dark .cloudops-stat__label,
+  .section--alt-dark .timeline-item .muted,
+  .section--alt-dark .benefit-card .muted {
+    color: var(--cg-gray);
+  }
+
   .section-header .lead {
     max-width: 72ch;
     margin-left: auto;
@@ -642,46 +662,14 @@ const benefits = [
     border-radius: 10px;
   }
   
-  .compare-cta {
-    background: linear-gradient(135deg, var(--cg-primary), var(--cg-primary-dark));
-  }
-  
-  .compare-cta h2,
-  .compare-cta .muted {
-    color: var(--cg-white);
-  }
-  
-  .compare-cta .muted {
-    opacity: 0.9;
-  }
-  
-  .compare-cta .cta--primary {
-    background-color: var(--cg-accent);
-    color: var(--cg-primary);
-    animation: pulseCta 2.8s ease-in-out infinite;
-  }
-  
-  .compare-cta .cta--primary:hover {
-    background-color: var(--cg-accent-dark);
-    color: var(--cg-primary);
-    animation: none;
-  }
-
-  @keyframes pulseCta {
-    0%, 100% { transform: translateY(0); box-shadow: 0 0 0 rgba(122, 194, 49, 0); }
-    50% { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(122, 194, 49, 0.35); }
-  }
-
   @media (prefers-reduced-motion: reduce) {
     .compare-stat,
     .evolution-card,
     .cloudops-card,
     .cloudops-stat,
     .timeline-item,
-    .benefit-card,
-    .compare-cta .cta--primary {
+    .benefit-card {
       transition: none;
-      animation: none;
     }
   }
   
