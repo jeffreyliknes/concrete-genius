@@ -1,6 +1,5 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { COMPANY } from '../utils/constants';
 
 const comparisonRows = [
   { feature: 'Measurement method', traditional: 'Volume based, mechanical gates', omni: 'Continuous mass flow, real time gravimetric' },
@@ -218,9 +217,7 @@ const benefits = [
           <h2>Built by Concrete Producers for Concrete Producers</h2>
           <p class="lead">Concrete Genius is located in Athabasca, Alberta. We design and manufacture the Omni Mixer, the Genius Batch PRO mobile wet batch plant, aggregate heaters, and cement silos. Every product we build comes from real experience in concrete production. We know what it takes to run a profitable pour because we have done it. That is why everything we design solves real problems, not theoretical ones.</p>
           <div class="about-contact">
-            <p><a href={COMPANY.phoneHref}>Phone: {COMPANY.phone}</a></p>
-            <p><a href="mailto:info@concretegenius.com">Email: info@concretegenius.com</a></p>
-            <p><a href="https://www.concretegenius.com">Website: www.concretegenius.com</a></p>
+            <a class="cta cta--primary" href="/contact#contact-form">Contact Form</a>
           </div>
         </div>
       </div>
@@ -454,12 +451,15 @@ const benefits = [
     border: 1px solid #e5e7eb;
   }
   
+  .section--about .lead {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
+
   .about-contact {
     margin-top: var(--spacing-lg);
-  }
-  
-  .about-contact p {
-    margin-bottom: var(--spacing-xs);
+    text-align: center;
   }
   
   .compare-cta {
