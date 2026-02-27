@@ -26,18 +26,21 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 <style>
   .page--404 {
-    min-height: 60vh;
+    min-height: calc(100vh - 280px);
     display: flex;
     align-items: center;
+    justify-content: center;
   }
   
   .error-section {
+    width: 100%;
     padding: var(--spacing-2xl) 0;
   }
   
   .error-content {
     max-width: 36rem;
     margin: 0 auto;
+    text-align: center;
   }
   
   .error-code {

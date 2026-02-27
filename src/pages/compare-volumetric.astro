@@ -1,0 +1,529 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { COMPANY } from '../utils/constants';
+
+const comparisonRows = [
+  { feature: 'Measurement method', traditional: 'Volume based, mechanical gates', omni: 'Continuous mass flow, real time gravimetric' },
+  { feature: 'Batch accuracy', traditional: 'Operator dependent', omni: 'Over 99% accuracy (plus or minus 2.5 ml per 100 weight)' },
+  { feature: 'Automation', traditional: 'Manual operator control', omni: 'Gen 5 full automation, adapts to conditions automatically' },
+  { feature: 'Cloud platform', traditional: 'None or basic', omni: 'Concrete CloudOps, full telematics, remote access from anywhere' },
+  { feature: 'Data per yard', traditional: 'Paper ticket', omni: '7,000 data points retained per yard' },
+  { feature: 'Satellite visibility', traditional: 'No', omni: '90 point monitoring, GPS tracking, remote diagnostics' },
+  { feature: 'Moisture compensation', traditional: 'Manual adjustment', omni: 'Automatic continuous sensing per aggregate' },
+  { feature: 'Mix design control', traditional: 'On machine only', omni: 'Push mix designs remotely from office to truck' },
+  { feature: 'Admixtures', traditional: 'Basic liquid, limited precision', omni: 'Up to 6 admixtures, liquid and powder, precision dispensing' },
+  { feature: 'Consistency', traditional: 'Operator dependent', omni: 'Same quality every pour regardless of who is driving' },
+  { feature: 'Rejected loads', traditional: 'Possible', omni: 'Zero rejected loads on record' },
+  { feature: 'Corrosion protection', traditional: 'Standard painted steel', omni: '70 year corrosion protection' },
+  { feature: 'Upgradability', traditional: 'Trade in for new features', omni: 'FlexiBuilt, add features without trading in' },
+  { feature: 'Dispatching and billing', traditional: 'Separate software or manual', omni: 'Fully integrated, booking to billing in one platform' },
+];
+
+const cloudOpsFeatures = [
+  { title: 'Remote Mix Design Push', desc: 'Build your mix in the office and push it directly to the truck. No phone calls. No misread settings. The mixer gets exactly what you designed.' },
+  { title: 'GPS Fleet Tracking', desc: 'See every mixer in your fleet live. Where it is, what it is producing, and how it is performing. Manage your whole fleet from your phone.' },
+  { title: 'Booking to Billing', desc: 'From the first call to the final invoice, everything runs through one platform. Schedule jobs, dispatch trucks, and bill customers all in one place.' },
+  { title: 'Paperless Delivery Slips', desc: 'Every pour generates a digital delivery slip with full batch data attached. No paper. No lost tickets. No disputes.' },
+  { title: 'Remote Monitoring and Diagnostics', desc: 'Troubleshoot, calibrate, and configure your machine from anywhere. Our team can access your system remotely to solve problems without anyone getting on a plane.' },
+  { title: '7,000 Data Points Per Yard', desc: 'Every single yard you produce is captured in full. That data is retained and available for analysis so you can prove quality, track trends, and protect yourself if questions ever come up.' },
+];
+
+const timelineItems = [
+  { gen: 'Gen 1 to 2', title: 'The Manual Era', desc: 'Volume based dispensing, operator controlled. Flexible and mobile but everything depended on the person behind the controls.', current: false },
+  { gen: 'Gen 3', title: 'Electronic Controls', desc: 'Basic digital readouts started replacing manual dials. Automation improved but the fundamentals did not change. Still volume based. Still operator dependent.', current: false },
+  { gen: 'Gen 4', title: 'Early Connectivity', desc: 'Basic telematics, improved sensors. The industry started talking about data but nobody had a real platform to do anything with it.', current: false },
+  { gen: 'Gen 5', title: 'Mass Flow Intelligence', desc: 'Full cloud integration through Concrete CloudOps. 7,000 data points per yard. Satellite visibility. Automated moisture compensation. Remote mix design push. Consistent concrete regardless of the operator or conditions on site. This is where we are today.', current: true },
+];
+
+const benefits = [
+  { title: 'You Can See Everything', desc: 'Full satellite visibility means you know what every mixer in your fleet is doing in real time. No more calling drivers to find out where they are or what is going on.' },
+  { title: 'Consistent Concrete Every Pour', desc: 'The Omni Mixer adapts automatically to changing conditions. New driver, different aggregate batch, bad weather, it does not matter. The mix stays on spec.' },
+  { title: 'You Have Proof', desc: 'Every pour is documented with 7,000 data points and a digital delivery slip. When a client questions your concrete, you have the data to back yourself up.' },
+  { title: 'Built to Last and Built to Grow', desc: '70 year corrosion protection. FlexiBuilt architecture means new features can be turned on without a trade in. Your machine grows with the technology.' },
+  { title: 'More Technical Concrete', desc: 'Up to 6 admixtures with precision dispensing opens up high performance mixes that were not practical with traditional volumetric production.' },
+  { title: 'Run a Tighter Operation', desc: 'Dispatching, scheduling, billing, GPS, and mix management all in one platform. Less admin, fewer mistakes, and more capacity to take on work.' },
+];
+---
+
+<BaseLayout 
+  title="Mass Flow On-Site Mixer vs Traditional Volumetric | Concrete Genius"
+  description="Compare the Concrete Genius Omni Mixer to traditional volumetric trucks. Mass flow, cloud intelligence, and zero rejected loads."
+  image="/images/logo.svg">
+  
+  <main class="page page--compare">
+    
+    <!-- SECTION 1: HERO -->
+    <section class="hero compare-hero">
+      <div class="container">
+        <div class="hero__content hero__content--centered">
+          <span class="hero__badge">Mass Flow On-Site Mixer | Generation 5</span>
+          <h1>Want More From Your Volumetric Mixer?</h1>
+          <p class="hero__lead">
+            Volumetric trucks put mixing on the job site. The Concrete Genius Omni Mixer puts a ready-mix plant on the job site. There is a big difference.
+          </p>
+          <p class="muted">
+            With over a decade of research and development, we built a mixer that produces consistent, documented, high-definition concrete on every pour regardless of the operator, the weather, or the job. Powered by Concrete CloudOps, our Gen 5 automation platform, you get full satellite visibility, real-time data, and cloud intelligence that traditional volumetric trucks simply cannot offer.
+          </p>
+          <div class="hero__cta-row">
+            <a class="cta cta--primary" href="/omni-mixing-technology">See Our Products</a>
+            <a class="cta cta--secondary" href="#compare-table">See How We Compare</a>
+          </div>
+        </div>
+        <div class="compare-stats-bar">
+          <div class="compare-stat"><span class="compare-stat__num">7,000</span><span class="compare-stat__label">Data points captured per yard</span></div>
+          <div class="compare-stat"><span class="compare-stat__num">Over 99%</span><span class="compare-stat__label">Batch accuracy</span></div>
+          <div class="compare-stat"><span class="compare-stat__num">100+ yd³/hr</span><span class="compare-stat__label">Production capacity</span></div>
+          <div class="compare-stat"><span class="compare-stat__num">Gen 5</span><span class="compare-stat__label">Automation platform</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: THE EVOLUTION -->
+    <section class="main-content section--evolution">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="hero__badge">The Evolution</span>
+          <h2>Same Job Site. Completely Different Results.</h2>
+          <p class="lead">Both mix on location. Only one knows exactly what it poured and can prove it.</p>
+        </div>
+        <div class="evolution-grid grid grid-2">
+          <article class="evolution-card evolution-card--traditional">
+            <span class="evolution-card__label">Traditional Volumetric (Cementech / ProAll)</span>
+            <h3>Good Enough Got You Here</h3>
+            <p class="muted">
+              Volumetric mixers changed the industry by bringing mixing to the job site. You load the materials, set the gates, and the auger does the work. It is flexible, mobile, and it works. But measurement is volume based and mechanical. Accuracy depends on the operator. When something goes wrong, you find out at the pour not before. And when the job is done, the data dies with the ticket.
+            </p>
+          </article>
+          <article class="evolution-card evolution-card--omni">
+            <span class="evolution-card__label">Mass Flow On-Site Mixer (Concrete Genius)</span>
+            <h3>Built for Producers Who Demand More</h3>
+            <p class="muted">
+              The Omni Mixer is built to ready-mix plant standards, then put on wheels. We measure by mass flow continuously in real time. The system adapts automatically to moisture changes, material variation, and conditions on the ground. Every batch is documented. Every pour is consistent. And everything uploads to the cloud through Concrete CloudOps so you have full visibility from anywhere, any time.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: COMPARISON TABLE -->
+    <section class="main-content section--table" id="compare-table">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="hero__badge">Compare</span>
+          <h2>The Numbers Don't Lie</h2>
+          <p class="lead">Here is how the Omni Mixer stacks up against traditional volumetric trucks across the things that matter most to a concrete producer.</p>
+        </div>
+        <div class="compare-table-wrapper">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th>Traditional Volumetric</th>
+                <th class="compare-table__omni-col">Concrete Genius Omni Mixer</th>
+              </tr>
+            </thead>
+            <tbody>
+              {comparisonRows.map((row) => (
+                <tr>
+                  <td><strong>{row.feature}</strong></td>
+                  <td>{row.traditional}</td>
+                  <td class="compare-table__omni-col">{row.omni}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: CLOUDOPS DEEP DIVE -->
+    <section class="main-content section--cloudops">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="hero__badge">The Intelligence Layer</span>
+          <h2>Concrete CloudOps is the Main Difference</h2>
+          <p class="lead">Every other volumetric mixer out there gives you a machine. We give you a machine and a platform. Concrete CloudOps is our proprietary subscription based software built specifically for concrete producers. It connects your fleet, your office, and your customers into one system. You have never had this kind of visibility into your operation before.</p>
+        </div>
+        <div class="cloudops-grid grid grid-2">
+          <div class="cloudops-features">
+            <div class="cloudops-features-grid">
+              {cloudOpsFeatures.map((f) => (
+                <article class="cloudops-card">
+                  <h4>{f.title}</h4>
+                  <p class="muted">{f.desc}</p>
+                </article>
+              ))}
+            </div>
+          </div>
+          <div class="cloudops-stats">
+            <div class="cloudops-stat-main">
+              <span class="cloudops-stat-main__num">7,000</span>
+              <span class="cloudops-stat-main__label">Data points captured on every yard you pour</span>
+            </div>
+            <div class="cloudops-stats-grid">
+              <div class="cloudops-stat"><span class="cloudops-stat__num">90</span><span class="cloudops-stat__label">Satellite monitoring points</span></div>
+              <div class="cloudops-stat"><span class="cloudops-stat__num">Gen 5</span><span class="cloudops-stat__label">Automation platform</span></div>
+              <div class="cloudops-stat"><span class="cloudops-stat__num">0</span><span class="cloudops-stat__label">Rejected loads on record</span></div>
+              <div class="cloudops-stat"><span class="cloudops-stat__num">Over 99%</span><span class="cloudops-stat__label">Batch accuracy</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: GENERATION TIMELINE -->
+    <section class="main-content section--timeline">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="hero__badge">How We Got Here</span>
+          <h2>We Did Not Just Build a Better Truck</h2>
+          <p class="lead">Over a decade of research and development went into every system on the Omni Mixer. Built by concrete producers for concrete producers. Generation 5 is what happens when you stop accepting what the industry told you was good enough.</p>
+        </div>
+        <div class="timeline-horizontal">
+          {timelineItems.map((item) => (
+            <article class={`timeline-item ${item.current ? 'timeline-item--current' : ''}`}>
+              <span class="timeline-item__gen">{item.gen}</span>
+              <h4>{item.title}</h4>
+              <p class="muted">{item.desc}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: WHY UPGRADE -->
+    <section class="main-content section--benefits">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="hero__badge">Why Producers Switch</span>
+          <h2>What You Actually Gain</h2>
+          <p class="lead">Beyond the specs, here is what moving to a Mass Flow On-Site Mixer means for your business every single day.</p>
+        </div>
+        <div class="benefits-grid grid grid-3">
+          {benefits.map((b) => (
+            <article class="benefit-card">
+              <h3>{b.title}</h3>
+              <p class="muted">{b.desc}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: ABOUT -->
+    <section class="main-content section--about">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="hero__badge">Who We Are</span>
+          <h2>Built by Concrete Producers for Concrete Producers</h2>
+          <p class="lead">Concrete Genius is located in Athabasca, Alberta. We design and manufacture the Omni Mixer, the Genius Batch PRO mobile wet batch plant, aggregate heaters, and cement silos. Every product we build comes from real experience in concrete production. We know what it takes to run a profitable pour because we have done it. That is why everything we design solves real problems, not theoretical ones.</p>
+          <div class="about-contact">
+            <p><a href={COMPANY.phoneHref}>Phone: {COMPANY.phone}</a></p>
+            <p><a href="mailto:info@concretegenius.com">Email: info@concretegenius.com</a></p>
+            <p><a href="https://www.concretegenius.com">Website: www.concretegenius.com</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: BOTTOM CTA -->
+    <section class="cta-section compare-cta">
+      <div class="container">
+        <div class="cta-panel text-center">
+          <h2>Ready to Produce High-Definition Concrete?</h2>
+          <p class="muted">Talk to our team about the Omni Mixer or the Genius Batch PRO mobile plant. We will walk you through what the right setup looks like for your operation.</p>
+          <a class="cta cta--primary" href="/contact">Talk to Concrete Genius</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</BaseLayout>
+
+<style>
+  .compare-hero .hero__content--centered {
+    max-width: 48rem;
+    margin: 0 auto;
+    text-align: center;
+  }
+  
+  .compare-stats-bar {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-2xl);
+    padding-top: var(--spacing-xl);
+    border-top: 1px solid #e5e7eb;
+  }
+  
+  .compare-stat {
+    text-align: center;
+  }
+  
+  .compare-stat__num {
+    display: block;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--cg-accent);
+    font-family: var(--font-family-heading);
+  }
+  
+  .compare-stat__label {
+    font-size: 0.875rem;
+    color: var(--cg-gray);
+  }
+  
+  .evolution-card {
+    padding: var(--spacing-xl);
+    border-radius: 12px;
+    border: 2px solid transparent;
+  }
+  
+  .evolution-card--traditional {
+    background-color: var(--cg-light);
+    border-color: #e5e7eb;
+  }
+  
+  .evolution-card--omni {
+    background: linear-gradient(135deg, rgba(133, 174, 51, 0.08), rgba(133, 174, 51, 0.04));
+    border-color: var(--cg-accent);
+  }
+  
+  .evolution-card__label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--cg-gray);
+    margin-bottom: var(--spacing-sm);
+  }
+  
+  .evolution-card--omni .evolution-card__label {
+    color: var(--cg-accent);
+  }
+  
+  .compare-table-wrapper {
+    overflow-x: auto;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+  }
+  
+  .compare-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9375rem;
+  }
+  
+  .compare-table th,
+  .compare-table td {
+    padding: var(--spacing-md) var(--spacing-lg);
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+  }
+  
+  .compare-table th {
+    background-color: var(--cg-primary);
+    color: var(--cg-white);
+    font-weight: 600;
+  }
+  
+  .compare-table__omni-col {
+    background-color: rgba(133, 174, 51, 0.12);
+  }
+  
+  .compare-table th.compare-table__omni-col {
+    background-color: var(--cg-accent);
+    color: var(--cg-primary);
+  }
+  
+  .compare-table tbody tr:hover td {
+    background-color: rgba(0, 0, 0, 0.02);
+  }
+  
+  .compare-table tbody tr:hover .compare-table__omni-col {
+    background-color: rgba(133, 174, 51, 0.18);
+  }
+  
+  .cloudops-features-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+  }
+  
+  .cloudops-card {
+    padding: var(--spacing-lg);
+    background-color: var(--cg-white);
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+  }
+  
+  .cloudops-card h4 {
+    font-size: 1rem;
+    margin-bottom: var(--spacing-xs);
+  }
+  
+  .cloudops-stats {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+  }
+  
+  .cloudops-stat-main {
+    text-align: center;
+    padding: var(--spacing-xl);
+    background: linear-gradient(135deg, var(--cg-primary), var(--cg-primary-dark));
+    color: var(--cg-white);
+    border-radius: 12px;
+  }
+  
+  .cloudops-stat-main__num {
+    display: block;
+    font-size: 4rem;
+    font-weight: 700;
+    font-family: var(--font-family-heading);
+    color: var(--cg-accent);
+  }
+  
+  .cloudops-stat-main__label {
+    font-size: 1rem;
+    opacity: 0.9;
+  }
+  
+  .cloudops-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+  }
+  
+  .cloudops-stat {
+    padding: var(--spacing-md);
+    background-color: var(--cg-light);
+    border-radius: 8px;
+    text-align: center;
+  }
+  
+  .cloudops-stat__num {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--cg-accent);
+  }
+  
+  .cloudops-stat__label {
+    font-size: 0.875rem;
+    color: var(--cg-gray);
+  }
+  
+  .timeline-horizontal {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-lg);
+  }
+  
+  .timeline-item {
+    padding: var(--spacing-lg);
+    background-color: var(--cg-light);
+    border-radius: 8px;
+    border: 2px solid transparent;
+  }
+  
+  .timeline-item--current {
+    background: linear-gradient(135deg, rgba(133, 174, 51, 0.12), rgba(133, 174, 51, 0.06));
+    border-color: var(--cg-accent);
+  }
+  
+  .timeline-item__gen {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--cg-accent);
+    margin-bottom: var(--spacing-xs);
+  }
+  
+  .timeline-item--current .timeline-item__gen {
+    color: var(--cg-primary);
+  }
+  
+  .benefit-card {
+    padding: var(--spacing-xl);
+    background-color: var(--cg-white);
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+  }
+  
+  .about-contact {
+    margin-top: var(--spacing-lg);
+  }
+  
+  .about-contact p {
+    margin-bottom: var(--spacing-xs);
+  }
+  
+  .compare-cta {
+    background: linear-gradient(135deg, var(--cg-primary), var(--cg-primary-dark));
+  }
+  
+  .compare-cta h2,
+  .compare-cta .muted {
+    color: var(--cg-white);
+  }
+  
+  .compare-cta .muted {
+    opacity: 0.9;
+  }
+  
+  .compare-cta .cta--primary {
+    background-color: var(--cg-accent);
+    color: var(--cg-primary);
+  }
+  
+  .compare-cta .cta--primary:hover {
+    background-color: var(--cg-accent-dark);
+    color: var(--cg-primary);
+  }
+  
+  @media (max-width: 992px) {
+    .compare-stats-bar {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .cloudops-grid {
+      grid-template-columns: 1fr;
+    }
+    
+    .cloudops-features-grid {
+      grid-template-columns: 1fr;
+    }
+    
+    .timeline-horizontal {
+      grid-template-columns: 1fr;
+    }
+    
+    .benefits-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .compare-stats-bar {
+      grid-template-columns: 1fr;
+    }
+    
+    .evolution-grid {
+      grid-template-columns: 1fr;
+    }
+    
+    .compare-table th,
+    .compare-table td {
+      padding: var(--spacing-sm);
+      font-size: 0.875rem;
+    }
+    
+    .cloudops-stats-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
