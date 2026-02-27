@@ -22,6 +22,8 @@ const siteUrl = Astro.site || 'https://concretegenius.com';
 const fullTitle = title.includes('Concrete Genius') ? title : `${title} | Concrete Genius`;
 const canonicalURL = canonical || new URL(Astro.url.pathname, siteUrl).href;
 const ogImageURL = new URL(image, siteUrl).href;
+const trackingHosts = new Set(['concretegenius.com', 'www.concretegenius.com']);
+const isTrackingEnabled = trackingHosts.has(Astro.url.hostname);
 ---
 
 <!doctype html>
@@ -123,20 +125,28 @@ const ogImageURL = new URL(image, siteUrl).href;
       "areaServed": ["CA", "US"]
     })} />
     
-    <!-- Google Tag Manager -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-T9G6ZPQV');</script>
-    <!-- End Google Tag Manager -->
+    {isTrackingEnabled && (
+      <>
+        <!-- Google Tag Manager -->
+        <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-T9G6ZPQV');</script>
+        <!-- End Google Tag Manager -->
+      </>
+    )}
     
   </head>
   <body>
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T9G6ZPQV"
-    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-    <!-- End Google Tag Manager (noscript) -->
+    {isTrackingEnabled && (
+      <>
+        <!-- Google Tag Manager (noscript) -->
+        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T9G6ZPQV"
+        height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+        <!-- End Google Tag Manager (noscript) -->
+      </>
+    )}
     <Header />
     
     <main id="main-content">
