@@ -288,6 +288,14 @@ const benefits = [
 </script>
 
 <style>
+  .page--compare .section-header {
+    margin-bottom: var(--spacing-xl);
+  }
+
+  .page--compare .section-header .lead {
+    margin-bottom: var(--spacing-lg);
+  }
+
   .section--alt-dark {
     background: linear-gradient(135deg, #2f430f, #1f2f08);
   }
@@ -313,10 +321,26 @@ const benefits = [
   }
 
   .section--alt-dark .evolution-card--traditional .muted,
+  .section--alt-dark .evolution-card--traditional h3,
+  .section--alt-dark .cloudops-card h4,
+  .section--alt-dark .cloudops-card .muted,
   .section--alt-dark .cloudops-stat__label,
   .section--alt-dark .timeline-item .muted,
+  .section--alt-dark .timeline-item h4,
+  .section--alt-dark .benefit-card h3,
   .section--alt-dark .benefit-card .muted {
     color: var(--cg-gray);
+  }
+
+  .section--alt-dark .evolution-card__label,
+  .section--alt-dark .timeline-item__gen {
+    color: #5f6a74;
+  }
+
+  .section--alt-dark .evolution-card--omni h3,
+  .section--alt-dark .evolution-card--omni .muted,
+  .section--alt-dark .evolution-card--omni .evolution-card__label {
+    color: var(--cg-white);
   }
 
   .section-header .lead {
