@@ -119,22 +119,32 @@ const benefits = [
           <span class="hero__badge">Compare</span>
           <h2>The Numbers Don't Lie</h2>
           <p class="lead">A straight head-to-head on the metrics that drive quality, consistency, uptime, and profit.</p>
+          <div class="compare-kpis">
+            <span>Traditional: mechanical and operator dependent</span>
+            <span>Omni Mixer: cloud connected and data verified</span>
+          </div>
         </div>
         <div class="compare-table-wrapper">
           <table class="compare-table">
             <thead>
               <tr>
                 <th>Feature</th>
-                <th>Traditional Volumetric</th>
-                <th class="compare-table__omni-col">Concrete Genius Omni Mixer</th>
+                <th class="compare-table__trad-head">
+                  <div class="compare-head-title">Traditional Volumetric</div>
+                  <div class="compare-head-sub">Cementech / Proall style</div>
+                </th>
+                <th class="compare-table__omni-col">
+                  <div class="compare-head-title">Concrete Genius Omni Mixer</div>
+                  <div class="compare-head-sub">Gen 5 Mass Flow On Site</div>
+                </th>
               </tr>
             </thead>
             <tbody>
               {comparisonRows.map((row) => (
                 <tr>
                   <td><strong>{row.feature}</strong></td>
-                  <td>{row.traditional}</td>
-                  <td class="compare-table__omni-col">{row.omni}</td>
+                  <td class="compare-table__trad-col">{row.traditional}</td>
+                  <td class="compare-table__omni-col"><span class="compare-table__check" aria-hidden="true">✓</span>{row.omni}</td>
                 </tr>
               ))}
             </tbody>
@@ -448,43 +458,107 @@ const benefits = [
   .compare-table-wrapper {
     overflow-x: auto;
     border-radius: 12px;
-    border: 1px solid #e5e7eb;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background-color: #0f1510;
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.35);
   }
   
+  .section--table {
+    background: #11171f;
+  }
+
+  .section--table .hero__badge {
+    color: #a9d957;
+  }
+
+  .section--table .section-header h2,
+  .section--table .section-header .lead {
+    color: var(--cg-white);
+  }
+
+  .compare-kpis {
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-sm);
+    flex-wrap: wrap;
+  }
+
+  .compare-kpis span {
+    display: inline-block;
+    padding: 0.4rem 0.8rem;
+    border-radius: 999px;
+    font-size: 0.8125rem;
+    color: #d6dbdf;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
   .compare-table {
     width: 100%;
     border-collapse: collapse;
     font-size: 0.9375rem;
+    color: #e9edf1;
   }
   
   .compare-table th,
   .compare-table td {
     padding: var(--spacing-md) var(--spacing-lg);
     text-align: left;
-    border-bottom: 1px solid #e5e7eb;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.09);
   }
   
   .compare-table th {
-    background-color: var(--cg-primary);
+    background-color: #161d26;
     color: var(--cg-white);
     font-weight: 600;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  }
+
+  .compare-head-title {
+    font-weight: 700;
+    font-size: 0.95rem;
+  }
+
+  .compare-head-sub {
+    margin-top: 0.25rem;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    opacity: 0.82;
+  }
+
+  .compare-table__trad-head {
+    color: #b6bec7;
   }
   
   .compare-table__omni-col {
-    background-color: rgba(133, 174, 51, 0.12);
+    background-color: rgba(122, 194, 49, 0.11);
+    color: #f3ffe7;
   }
   
   .compare-table th.compare-table__omni-col {
-    background-color: var(--cg-accent);
-    color: var(--cg-primary);
+    background-color: #2e5012;
+    color: #d7ff9e;
+    border-top: 2px solid #86d43f;
+  }
+
+  .compare-table__trad-col {
+    color: #9ba4ad;
+  }
+
+  .compare-table__check {
+    display: inline-block;
+    color: #8ae34b;
+    font-weight: 700;
+    margin-right: 0.45rem;
   }
   
   .compare-table tbody tr:hover td {
-    background-color: rgba(0, 0, 0, 0.02);
+    background-color: rgba(255, 255, 255, 0.03);
   }
   
   .compare-table tbody tr:hover .compare-table__omni-col {
-    background-color: rgba(133, 174, 51, 0.18);
+    background-color: rgba(122, 194, 49, 0.18);
   }
   
   .cloudops-features-grid {
