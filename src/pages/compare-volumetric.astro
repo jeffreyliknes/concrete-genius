@@ -74,6 +74,14 @@ const benefits = [
           <div class="compare-stat"><span class="compare-stat__num">100+ yd³/hr</span><span class="compare-stat__label">Production capacity</span></div>
           <div class="compare-stat"><span class="compare-stat__num">Gen 5</span><span class="compare-stat__label">Automation platform</span></div>
         </div>
+        <div class="compare-hero-media grid grid-2">
+          <figure class="compare-media-card">
+            <img src="/images/compare-drone-1.png" alt="Concrete Genius Omni Mixer operating on site with support trucks" loading="lazy" />
+          </figure>
+          <figure class="compare-media-card">
+            <img src="/images/compare-drone-2.png" alt="Top view of Omni Mixer setup and on-site operations" loading="lazy" />
+          </figure>
+        </div>
       </div>
     </section>
 
@@ -155,6 +163,9 @@ const benefits = [
             </div>
           </div>
           <div class="cloudops-stats">
+            <figure class="cloudops-image-wrap">
+              <img src="/images/compare-omni-specs.png" alt="Omni Mixer specification graphic with capacities and production rate" loading="lazy" />
+            </figure>
             <div class="cloudops-stat-main">
               <span class="cloudops-stat-main__num">7,000</span>
               <span class="cloudops-stat-main__label">Data points captured on every yard you pour</span>
@@ -215,6 +226,9 @@ const benefits = [
         <div class="section-header text-center">
           <span class="hero__badge">Who We Are</span>
           <h2>Built by Concrete Producers for Concrete Producers</h2>
+          <figure class="about-image-wrap">
+            <img src="/images/compare-about-pump.png" alt="Concrete pour operation using Concrete Genius equipment" loading="lazy" />
+          </figure>
           <p class="lead">Concrete Genius is based in Athabasca, Alberta. We build Omni Mixers, Genius Batch PRO mobile plants, aggregate heaters, and cement silos from direct field experience so producers can pour with more control, confidence, and consistency.</p>
           <div class="about-contact">
             <a class="cta cta--primary" href="#lead-form">Get Your Custom Comparison</a>
@@ -297,6 +311,10 @@ const benefits = [
     margin: 0 auto;
     text-align: center;
   }
+
+  .page--compare .hero__cta-row {
+    justify-content: center;
+  }
   
   .compare-stats-bar {
     display: grid;
@@ -305,6 +323,24 @@ const benefits = [
     margin-top: var(--spacing-2xl);
     padding-top: var(--spacing-xl);
     border-top: 1px solid #e5e7eb;
+  }
+
+  .compare-hero-media {
+    margin-top: var(--spacing-xl);
+    align-items: stretch;
+  }
+
+  .compare-media-card {
+    margin: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+  }
+
+  .compare-media-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.16);
   }
   
   .compare-stat {
@@ -437,6 +473,19 @@ const benefits = [
     flex-direction: column;
     gap: var(--spacing-lg);
   }
+
+  .cloudops-image-wrap {
+    margin: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+  }
+
+  .cloudops-image-wrap:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.18);
+  }
   
   .cloudops-stat-main {
     text-align: center;
@@ -551,6 +600,26 @@ const benefits = [
   .about-contact {
     margin-top: var(--spacing-lg);
     text-align: center;
+  }
+
+  .about-image-wrap {
+    margin: 0 auto var(--spacing-lg);
+    max-width: 900px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+  }
+
+  .about-image-wrap:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.18);
+  }
+
+  .about-contact .cta,
+  .compare-cta .cta-panel .cta {
+    margin-left: auto;
+    margin-right: auto;
   }
 
   .section--lead-form .lead {
