@@ -1,0 +1,382 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Mobile Batching Plant Canada | Concrete Genius"
+  description="Concrete Genius mobile batching plants deliver fresh, on-spec concrete anywhere in Canada. No fixed plant needed. Built for remote, highway, and infrastructure projects."
+  image="/images/products/genius-batch-pro.avif">
+  <main class="page page--product page--mobile-canada">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero__content grid grid-2">
+          <div class="hero__text reveal">
+            <span class="hero__badge">Mobile / On-Site Concrete</span>
+            <h1>Mobile Batching Plant Canada</h1>
+            <p class="hero__lead">
+              Fresh concrete on-site, anywhere in Canada — no fixed plant, no wasted loads, no minimum orders.
+            </p>
+            <div class="hero__cta-row">
+              <a class="cta cta--primary" href="/contact">Request a Demo</a>
+              <a class="cta cta--secondary" href="#how-it-works">How It Works</a>
+            </div>
+          </div>
+          <figure class="hero__media hero__media--dual reveal">
+            <img
+              src="/images/products/genius-batch-pro.avif"
+              alt="Genius Batch PRO mobile batching plant deployed on a Canadian job site"
+              loading="eager">
+            <img
+              src="/images/omni/omni-mixer-hero.avif"
+              alt="OMNI Mixer — on-site concrete mixing in the field"
+              loading="eager"
+              class="hero__media-secondary">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- PERFORMANCE STATS -->
+    <section class="main-content section--stats" id="performance">
+      <div class="container">
+        <div class="reveal">
+          <h2 class="text-center">Performance at a Glance</h2>
+          <div class="performance-grid grid grid-4">
+            <article class="panel stat">
+              <div class="stat__number num" data-count="40">0</div>
+              <div class="stat__label muted">yd³/hr throughput</div>
+            </article>
+            <article class="panel stat">
+              <div class="stat__number">≤±1%</div>
+              <div class="stat__label muted">cement accuracy (by mass)</div>
+            </article>
+            <article class="panel stat">
+              <div class="stat__number num" data-count="17">0</div>
+              <div class="stat__label muted">% CO₂ reduction vs traditional batch plant</div>
+            </article>
+            <article class="panel stat">
+              <div class="stat__number num" data-count="11">0</div>
+              <div class="stat__label muted">yrs zero rejected loads*</div>
+            </article>
+          </div>
+          <p class="text-center muted" style="font-size: 0.875rem; margin-top: var(--spacing-md);">
+            *Based on internal QC logs; request a demo to validate against your mix.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="main-content section--dark" id="how-it-works">
+      <div class="container">
+        <div class="grid grid-2 align-center">
+          <article class="stack reveal">
+            <h2>How It Works</h2>
+            <p class="lead">
+              Mix anywhere. Pour on-spec. No plant required.
+            </p>
+            <div class="timeline">
+              <div class="step">
+                <div class="dot"></div>
+                <div>
+                  <h3>1. Load</h3>
+                  <p>Aggregate, cement, water, and admixtures loaded into onboard hoppers at the job site.</p>
+                </div>
+              </div>
+              <div class="step">
+                <div class="dot"></div>
+                <div>
+                  <h3>2. Mix</h3>
+                  <p>OMNI Mixing Technology™ doses and blends every liter in real time, auto-correcting to stay on-spec.</p>
+                </div>
+              </div>
+              <div class="step">
+                <div class="dot"></div>
+                <div>
+                  <h3>3. Pour</h3>
+                  <p>Fresh concrete delivered directly to the placement point — zero transit time, zero slump loss.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+          <figure class="reveal">
+            <img
+              src="/images/omni/aggregate-hoppers.avif"
+              alt="Aggregate hoppers loaded and ready for on-site concrete production"
+              class="img-rounded"
+              loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHO IT'S FOR -->
+    <section class="main-content section--stats">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <h2>Who It's For</h2>
+          <p class="lead">Built for Canadian projects that can't wait on a fixed plant</p>
+        </div>
+        <div class="features-grid grid grid-2">
+          <article class="feature-card reveal">
+            <h3>Highway &amp; Infrastructure</h3>
+            <p class="muted">Long corridors, remote pours, DOT-spec projects — mobile batching keeps production moving without depending on a fixed plant.</p>
+          </article>
+          <article class="feature-card reveal">
+            <h3>Northern &amp; Remote Sites</h3>
+            <p class="muted">No ready-mix delivery in range? Fly-in access, northern corridors, and off-highway projects across Canada get consistent concrete on-site.</p>
+          </article>
+          <article class="feature-card reveal">
+            <h3>Urban Construction</h3>
+            <p class="muted">Tight city sites where timing is everything and minimum-load fees eat into margin. Mix exactly what you need, when you need it.</p>
+          </article>
+          <article class="feature-card reveal">
+            <h3>Industrial &amp; Mining</h3>
+            <p class="muted">Consistent, spec-controlled output in the harsh conditions Canadian industrial sites demand — weather, dust, and all.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE TECHNOLOGY -->
+    <section class="main-content section--dark">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <h2>Built on OMNI Mixing Technology™</h2>
+          <p class="lead">The same closed-loop system trusted on highway and industrial projects across North America.</p>
+        </div>
+        <div class="features-grid grid grid-2">
+          <article class="feature-card reveal">
+            <h3>Dynamic Feedback Control</h3>
+            <p class="muted">Sensors track cement, water, and admixtures per liter. Deviations corrected in milliseconds — no drift, no rejected loads.</p>
+          </article>
+          <article class="feature-card reveal">
+            <h3>Mix Design Library</h3>
+            <p class="muted">Save, lock, and recall approved designs with role-based access. Consistency across every pour, every operator.</p>
+          </article>
+          <article class="feature-card reveal">
+            <h3>CloudOps Telemetry</h3>
+            <p class="muted">Real-time QC logs exportable for DOT and owner transparency. Full visibility from anywhere in Canada via <a href="/concrete-cloudops">CloudOps™</a>.</p>
+          </article>
+          <article class="feature-card reveal">
+            <h3>Modular Hardware</h3>
+            <p class="muted">Built for field serviceability. Swap hoppers, pumps, or controls fast — because downtime on a remote Canadian job site is expensive.</p>
+          </article>
+        </div>
+        <div class="text-center" style="margin-top: var(--spacing-xl);">
+          <a class="cta cta--secondary" href="/omni-mixing-technology">Explore the Technology</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CANADA NEEDS MOBILE BATCHING -->
+    <section class="main-content why-canada-section">
+      <div class="container">
+        <div class="grid grid-2 why-canada-grid">
+          <div class="reveal why-canada-cards">
+            <h2>Why Canada Needs Mobile Batching</h2>
+            <div class="results-grid grid grid-2" style="margin-top: var(--spacing-lg);">
+              <div class="panel why-canada-panel">
+                <h3>Vast Geography</h3>
+                <p class="muted">Canada's job sites are far from fixed plants. Every kilometer of transit costs slump, time, and margin.</p>
+              </div>
+              <div class="panel why-canada-panel">
+                <h3>Remote Access</h3>
+                <p class="muted">Northern corridors, fly-in sites, and off-highway projects can't wait on a ready-mix truck. Mobile batching makes them viable.</p>
+              </div>
+              <div class="panel why-canada-panel">
+                <h3>Short Weather Windows</h3>
+                <p class="muted">Canadian seasons don't wait. Mobile mixing keeps you pouring when the window opens, without logistics delays.</p>
+              </div>
+              <div class="panel why-canada-panel">
+                <h3>No Minimums</h3>
+                <p class="muted">Order exactly what the pour needs. No short-load fees, no partial drums, no waste.</p>
+              </div>
+            </div>
+          </div>
+          <figure class="reveal why-canada-figure">
+            <img
+              src="/images/shared-image-7.avif"
+              alt="Concrete Genius mobile batching crew on a Canadian job site"
+              class="why-canada-img"
+              loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="main-content section--dark cta-banner">
+      <div class="container">
+        <div class="cta-banner__inner text-center reveal">
+          <h2>Ready to bring the plant to your job site?</h2>
+          <p class="lead">Talk to our team about your project — we operate across Canada.</p>
+          <div class="cta-row" style="justify-content: center; margin-top: var(--spacing-lg);">
+            <a class="cta cta--primary" href="/contact">Request a Demo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <a class="float-cta" href="/contact" aria-label="Request a Demo">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M5 12h14M13 5l7 7-7 7" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+    <span>Request a Demo</span>
+  </a>
+
+  <script>
+  (function(){
+    function init(){
+      const root = document.querySelector('.page--mobile-canada');
+      if(!root) return;
+      const counters = root.querySelectorAll('.num[data-count]');
+      const reveals = root.querySelectorAll('.reveal');
+      const revealIO = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if(entry.isIntersecting){ entry.target.classList.add('on'); revealIO.unobserve(entry.target); }
+        });
+      }, { threshold: 0.12 });
+      reveals.forEach(el => revealIO.observe(el));
+      const counterIO = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if(entry.isIntersecting){
+            const el = entry.target;
+            const target = +el.dataset.count;
+            let current = 0;
+            const step = Math.max(1, Math.ceil(target / 60));
+            const update = () => {
+              current += step;
+              if(current > target) current = target;
+              el.textContent = current;
+              if(current < target) requestAnimationFrame(update);
+            };
+            update();
+            counterIO.unobserve(el);
+          }
+        });
+      }, { threshold: 0.4 });
+      counters.forEach(el => counterIO.observe(el));
+    }
+    document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', init) : init();
+  })();
+  </script>
+</BaseLayout>
+
+<style>
+  .performance-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-xl);
+  }
+  .timeline {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+  }
+  .step {
+    display: flex;
+    gap: var(--spacing-md);
+    align-items: flex-start;
+  }
+  .step .dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--cg-accent);
+    margin-top: 0.5rem;
+    flex-shrink: 0;
+  }
+  .step h3 { margin-bottom: var(--spacing-xs); }
+  .step p { margin: 0; }
+  .section--dark .step p { color: rgba(255,255,255,0.85); }
+  .section--dark .step h3 { color: var(--cg-white); }
+
+  .section-header h2 { margin-bottom: var(--spacing-sm); }
+  .section-header .lead { margin: 0 auto; }
+
+  /* Dual hero images */
+  .hero__media--dual {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+  }
+  .hero__media--dual img {
+    width: 100%;
+    border-radius: 12px;
+    object-fit: cover;
+  }
+  .hero__media--dual img:first-child {
+    flex: 1 1 60%;
+    max-height: 320px;
+  }
+  .hero__media-secondary {
+    flex: 1 1 40%;
+    max-height: 220px;
+  }
+
+  /* Why Canada */
+  .why-canada-figure {
+    margin: 0;
+    align-self: stretch;
+    min-height: 320px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  }
+  .why-canada-img {
+    width: 100%;
+    height: 100%;
+    min-height: 320px;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px;
+  }
+  .why-canada-panel {
+    padding: var(--spacing-lg);
+    border-radius: 12px;
+  }
+  .why-canada-panel h3 {
+    color: var(--cg-primary);
+    margin-bottom: var(--spacing-xs);
+  }
+  .why-canada-panel p {
+    margin: 0;
+  }
+
+  /* CTA Banner */
+  .cta-banner {
+    padding: var(--spacing-3xl) 0;
+  }
+  .cta-banner__inner {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+  .cta-banner__inner h2 {
+    margin-bottom: var(--spacing-sm);
+  }
+  .cta-banner__inner .lead {
+    margin: 0 auto;
+  }
+
+  @media (max-width: 992px) {
+    .performance-grid { grid-template-columns: repeat(2, 1fr); }
+    .why-canada-grid { grid-template-columns: 1fr; }
+    .why-canada-figure { min-height: 260px; order: -1; }
+    .why-canada-img { min-height: 260px; }
+  }
+  @media (max-width: 768px) {
+    .performance-grid { grid-template-columns: 1fr; }
+    .hero__media--dual { flex-direction: row; }
+    .hero__media--dual img:first-child { max-height: 200px; }
+    .hero__media-secondary { max-height: 200px; }
+  }
+  @media (max-width: 540px) {
+    .hero__media--dual { flex-direction: column; }
+  }
+</style>
