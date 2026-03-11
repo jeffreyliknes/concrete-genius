@@ -5,7 +5,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 <BaseLayout
   title="Mobile Batching Plant Canada | Concrete Genius"
   description="Concrete Genius mobile batching plants deliver fresh, on-spec concrete anywhere in Canada. No fixed plant needed. Built for remote, highway, and infrastructure projects."
-  image="/images/products/genius-batch-pro.avif">
+  image="/images/omni/omni-mixer-hero.avif">
   <main class="page page--product page--mobile-canada">
 
     <!-- HERO -->
@@ -23,16 +23,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
               <a class="cta cta--secondary" href="#how-it-works">How It Works</a>
             </div>
           </div>
-          <figure class="hero__media hero__media--dual reveal">
-            <img
-              src="/images/products/genius-batch-pro.avif"
-              alt="Genius Batch PRO mobile batching plant deployed on a Canadian job site"
-              loading="eager">
+          <figure class="hero__media reveal">
             <img
               src="/images/omni/omni-mixer-hero.avif"
               alt="OMNI Mixer — on-site concrete mixing in the field"
-              loading="eager"
-              class="hero__media-secondary">
+              loading="eager">
           </figure>
         </div>
       </div>
@@ -103,8 +98,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           </article>
           <figure class="reveal">
             <img
-              src="/images/omni/aggregate-hoppers.avif"
-              alt="Aggregate hoppers loaded and ready for on-site concrete production"
+              src="/images/products/genius-batch-pro.avif"
+              alt="Genius Batch PRO mobile batching plant on a Canadian job site"
               class="img-rounded"
               loading="lazy">
           </figure>
@@ -166,7 +161,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           </article>
         </div>
         <div class="text-center" style="margin-top: var(--spacing-xl);">
-          <a class="cta cta--secondary" href="/omni-mixing-technology">Explore the Technology</a>
+          <a class="cta cta--primary" href="/omni-mixing-technology">Explore the Technology</a>
         </div>
       </div>
     </section>
@@ -203,19 +198,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
               class="why-canada-img"
               loading="lazy">
           </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- CTA BANNER -->
-    <section class="main-content section--dark cta-banner">
-      <div class="container">
-        <div class="cta-banner__inner text-center reveal">
-          <h2>Ready to bring the plant to your job site?</h2>
-          <p class="lead">Talk to our team about your project — we operate across Canada.</p>
-          <div class="cta-row" style="justify-content: center; margin-top: var(--spacing-lg);">
-            <a class="cta cta--primary" href="/contact">Request a Demo</a>
-          </div>
         </div>
       </div>
     </section>
@@ -300,26 +282,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   .section-header h2 { margin-bottom: var(--spacing-sm); }
   .section-header .lead { margin: 0 auto; }
 
-  /* Dual hero images */
-  .hero__media--dual {
-    display: flex;
-    flex-direction: column;
-    gap: var(--spacing-md);
-  }
-  .hero__media--dual img {
-    width: 100%;
-    border-radius: 12px;
-    object-fit: cover;
-  }
-  .hero__media--dual img:first-child {
-    flex: 1 1 60%;
-    max-height: 320px;
-  }
-  .hero__media-secondary {
-    flex: 1 1 40%;
-    max-height: 220px;
-  }
-
   /* Why Canada */
   .why-canada-figure {
     margin: 0;
@@ -349,21 +311,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     margin: 0;
   }
 
-  /* CTA Banner */
-  .cta-banner {
-    padding: var(--spacing-3xl) 0;
-  }
-  .cta-banner__inner {
-    max-width: 720px;
-    margin: 0 auto;
-  }
-  .cta-banner__inner h2 {
-    margin-bottom: var(--spacing-sm);
-  }
-  .cta-banner__inner .lead {
-    margin: 0 auto;
-  }
-
   @media (max-width: 992px) {
     .performance-grid { grid-template-columns: repeat(2, 1fr); }
     .why-canada-grid { grid-template-columns: 1fr; }
@@ -372,11 +319,5 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   }
   @media (max-width: 768px) {
     .performance-grid { grid-template-columns: 1fr; }
-    .hero__media--dual { flex-direction: row; }
-    .hero__media--dual img:first-child { max-height: 200px; }
-    .hero__media-secondary { max-height: 200px; }
-  }
-  @media (max-width: 540px) {
-    .hero__media--dual { flex-direction: column; }
   }
 </style>
