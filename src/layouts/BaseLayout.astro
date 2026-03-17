@@ -119,12 +119,6 @@ const isTrackingEnabled = trackingHosts.has(Astro.url.hostname);
       "areaServed": ["CA", "US"]
     })} />
     
-    <!-- CookieYes - loads on ALL pages, before GTM so it can control other tags -->
-    <script
-      async
-      src="https://cdn-cookieyes.com/client_data/28fdaa815e0336269a564854ff20db7e/script.js"
-    ></script>
-
     <!-- GTM - only on live site -->
     {isTrackingEnabled && (
       <>
