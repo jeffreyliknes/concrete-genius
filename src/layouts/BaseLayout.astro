@@ -9,13 +9,15 @@ interface Props {
   description?: string;
   image?: string;
   canonical?: string;
+  noindex?: boolean;
 }
 
-const { 
-  title, 
+const {
+  title,
   description = 'High-capacity, accurate concrete mixers designed by producers for producers. 100+ yd³/hr, zero rejected loads in 11 years.',
   image = '/images/logo.png',
-  canonical
+  canonical,
+  noindex = false,
 } = Astro.props;
 
 const siteUrl = Astro.site || 'https://concretegenius.com';
@@ -38,6 +40,7 @@ const isTrackingEnabled = trackingHosts.has(Astro.url.hostname);
     <meta name="title" content={fullTitle} />
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalURL} />
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />

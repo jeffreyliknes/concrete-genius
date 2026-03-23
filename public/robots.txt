@@ -1,0 +1,12 @@
+User-agent: *
+Disallow: /wp-admin/
+Disallow: /wp-content/
+Disallow: /wp-includes/
+Disallow: /wp-login.php
+Disallow: /wp-cron.php
+Disallow: /wp-config.php
+Disallow: /wp-comments-post.php
+Disallow: /xmlrpc.php
+Disallow: /thank-you/
+
+Sitemap: https://concretegenius.com/sitemap-index.xml

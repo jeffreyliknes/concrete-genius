@@ -1,0 +1,20 @@
+{
+  "redirects": [
+    { "source": "/contact-us",                                       "destination": "/contact/", "permanent": true },
+    { "source": "/contact-us/",                                      "destination": "/contact/", "permanent": true },
+    { "source": "/frequently-asked-questions",                       "destination": "/faq/",     "permanent": true },
+    { "source": "/frequently-asked-questions/",                      "destination": "/faq/",     "permanent": true },
+    { "source": "/cement-silos-horizontal-vertical-models",          "destination": "/cement-silos/", "permanent": true },
+    { "source": "/cement-silos-horizontal-vertical-models/",         "destination": "/cement-silos/", "permanent": true },
+    { "source": "/concrete-genius-on-site-batching-case-study",      "destination": "/case-study/",   "permanent": true },
+    { "source": "/concrete-genius-on-site-batching-case-study/",     "destination": "/case-study/",   "permanent": true },
+    { "source": "/products-concrete-genius-mfg",                     "destination": "/products/",     "permanent": true },
+    { "source": "/products-concrete-genius-mfg/",                    "destination": "/products/",     "permanent": true },
+    { "source": "/products/cement-silos",                            "destination": "/cement-silos/",          "permanent": true },
+    { "source": "/products/cement-silos/",                           "destination": "/cement-silos/",          "permanent": true },
+    { "source": "/products/omni-mixer",                              "destination": "/omni-mixing-technology/","permanent": true },
+    { "source": "/products/omni-mixer/",                             "destination": "/omni-mixing-technology/","permanent": true },
+    { "source": "/products/genius-batch-pro",                        "destination": "/genius-batch-pro/",      "permanent": true },
+    { "source": "/products/genius-batch-pro/",                       "destination": "/genius-batch-pro/",      "permanent": true }
+  ]
+}
